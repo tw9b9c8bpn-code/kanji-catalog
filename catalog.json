@@ -1003,6 +1003,10 @@
     [
       ["追", "ツイ / お(う)", "tsui / o(u)", "truy", "Chase, add on", ""],
       ["追加", "ついか", "tsuika", "truy gia", "Addition, adding on", ""]
+    ],
+    [
+      ["五", "ゴ / いつ(つ)", "go / itsu(tsu)", "ngũ", "Five", ""],
+      ["五十音", "ごじゅうおん", "gojūon", "ngũ thập âm", "The kana chart", "Fifty sounds, set in a grid of vowels and consonants."]
     ]
   ]
 }
