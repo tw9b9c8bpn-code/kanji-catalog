@@ -1007,6 +1007,10 @@
     [
       ["五", "ゴ / いつ(つ)", "go / itsu(tsu)", "ngũ", "Five", ""],
       ["五十音", "ごじゅうおん", "gojūon", "ngũ thập âm", "The kana chart", "Fifty sounds, set in a grid of vowels and consonants."]
+    ],
+    [
+      ["仮", "カ・ケ / かり", "ka, ke / kari", "giả", "Temporary, borrowed", "What is borrowed can still become your own."],
+      ["仮名", "かな", "kana", "giả danh", "Kana", "Borrowed names: kanji lent for their sound."]
     ]
   ]
 }
