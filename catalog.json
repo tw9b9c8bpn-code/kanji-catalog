@@ -945,6 +945,64 @@
       ["喜劇", "きげき", "kigeki", "hỷ kịch", "Comedy", ""],
       ["喜色", "きしょく", "kishoku", "hỷ sắc", "Joyful look", ""],
       ["喜寿", "きじゅ", "kiju", "hỷ thọ", "77th birthday", "喜 in cursive looks like 七十七."]
+    ],
+    [
+      ["更", "コウ / さら・ふ(ける)", "kō / sara, fu(keru)", "canh", "Renew; anew", "What has grown stale can be made new."],
+      ["更新", "こうしん", "kōshin", "canh tân", "Update, renewal", "Make it new again."]
+    ],
+    [
+      ["習", "シュウ / なら(う)", "shū / nara(u)", "tập", "Learn, practice", "Learning is doing it again."],
+      ["習慣", "しゅうかん", "shūkan", "tập quán", "Habit", "Small acts, repeated, become who you are."]
+    ],
+    [
+      ["次", "ジ・シ / つぎ", "ji, shi / tsugi", "thứ", "Next", "One thing, then the next."],
+      ["次回", "じかい", "jikai", "thứ hồi", "Next time", ""],
+      ["次第", "しだい", "shidai", "thứ đệ", "Depending on; as soon as", ""]
+    ],
+    [
+      ["付", "フ / つ(ける)", "fu / tsu(keru)", "phó", "Attach", "Some things matter by what they hold on to."],
+      ["付箋", "ふせん", "fusen", "phó tiên", "Sticky note", "A thought stuck where you will see it."],
+      ["付録", "ふろく", "furoku", "phó lục", "Appendix, bonus", ""]
+    ],
+    [
+      ["枝", "シ / えだ", "shi / eda", "chi", "Branch", "Every branch leads back to its root."],
+      ["枝葉", "しよう", "shiyō", "chi diệp", "Minor details", "Don't lose the trunk for the leaves."]
+    ],
+    [
+      ["支", "シ / ささ(える)", "shi / sasa(eru)", "chi", "Branch off; support", ""],
+      ["支店", "してん", "shiten", "chi điếm", "Branch office", ""]
+    ],
+    [
+      ["部", "ブ", "bu", "bộ", "Part, section", ""],
+      ["部首", "ぶしゅ", "bushu", "bộ thủ", "Radical", "The part a dictionary sorts a kanji by."]
+    ],
+    [
+      ["容", "ヨウ", "yō", "dung", "Contain; form", "A roof over a valley: room to hold things."],
+      ["容量", "ようりょう", "yōryō", "dung lượng", "Capacity, size limit", "Same as Vietnamese dung lượng."]
+    ],
+    [
+      ["公", "コウ / おおやけ", "kō / ōyake", "công", "Public", ""],
+      ["公開", "こうかい", "kōkai", "công khai", "Public, open to all", "Same as Vietnamese công khai."]
+    ],
+    [
+      ["辞", "ジ / や(める)", "ji / ya(meru)", "từ", "Words; resign", ""],
+      ["辞書", "じしょ", "jisho", "từ thư", "Dictionary", "Words, kept in order."]
+    ],
+    [
+      ["練", "レン / ね(る)", "ren / ne(ru)", "luyện", "Train, refine", "Kneaded until it holds."],
+      ["練習", "れんしゅう", "renshū", "luyện tập", "Practice", ""]
+    ],
+    [
+      ["便", "ベン・ビン / たよ(り)", "ben, bin / tayo(ri)", "tiện", "Convenient; mail", ""],
+      ["便箋", "びんせん", "binsen", "tiện tiên", "Letter paper", ""]
+    ],
+    [
+      ["価", "カ / あたい", "ka / atai", "giá", "Price, value", ""],
+      ["価格", "かかく", "kakaku", "giá cách", "Price", ""]
+    ],
+    [
+      ["追", "ツイ / お(う)", "tsui / o(u)", "truy", "Chase, add on", ""],
+      ["追加", "ついか", "tsuika", "truy gia", "Addition, adding on", ""]
     ]
   ]
 }
