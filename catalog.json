@@ -1019,6 +1019,10 @@
     [
       ["季", "キ", "ki", "quý", "Season", ""],
       ["季節", "きせつ", "kisetsu", "quý tiết", "Season", "Japan counts 24 small seasons, and 72 smaller ones."]
+    ],
+    [
+      ["注", "チュウ / そそ(ぐ)", "chū / soso(gu)", "chú", "Pour; focus on", "Pour your attention into one thing."],
+      ["注文", "ちゅうもん", "chūmon", "chú văn", "Order (food, goods)", "ご注文は？: What would you like to order?"]
     ]
   ]
 }
