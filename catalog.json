@@ -1011,6 +1011,14 @@
     [
       ["仮", "カ・ケ / かり", "ka, ke / kari", "giả", "Temporary, borrowed", "What is borrowed can still become your own."],
       ["仮名", "かな", "kana", "giả danh", "Kana", "Borrowed names: kanji lent for their sound."]
+    ],
+    [
+      ["曜", "ヨウ", "yō", "diệu", "Day of the week; shining", "The seven lights that name the week."],
+      ["曜日", "ようび", "yōbi", "diệu nhật", "Day of the week", "Named for the sun, moon and five planets."]
+    ],
+    [
+      ["季", "キ", "ki", "quý", "Season", ""],
+      ["季節", "きせつ", "kisetsu", "quý tiết", "Season", "Japan counts 24 small seasons, and 72 smaller ones."]
     ]
   ]
 }
