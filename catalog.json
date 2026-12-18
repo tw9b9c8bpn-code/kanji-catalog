@@ -1023,6 +1023,10 @@
     [
       ["注", "チュウ / そそ(ぐ)", "chū / soso(gu)", "chú", "Pour; focus on", "Pour your attention into one thing."],
       ["注文", "ちゅうもん", "chūmon", "chú văn", "Order (food, goods)", "ご注文は？: What would you like to order?"]
+    ],
+    [
+      ["濁", "ダク / にご(る)", "daku / nigo(ru)", "trọc", "Muddy, cloudy; voiced", "Water made murky."],
+      ["濁点", "だくてん", "dakuten", "trọc điểm", "Voicing mark ゛ (ten-ten)", "か + ゛ = が: the 'muddy' mark that voices a sound"]
     ]
   ]
 }
