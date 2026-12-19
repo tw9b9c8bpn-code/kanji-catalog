@@ -1027,6 +1027,14 @@
     [
       ["濁", "ダク / にご(る)", "daku / nigo(ru)", "trọc", "Muddy, cloudy; voiced", "Water made murky."],
       ["濁点", "だくてん", "dakuten", "trọc điểm", "Voicing mark ゛ (ten-ten)", "か + ゛ = が: the 'muddy' mark that voices a sound"]
+    ],
+    [
+      ["週", "シュウ", "shū", "chu", "Week", "Going 辶 around 周: a week comes round again."],
+      ["週末", "しゅうまつ", "shūmatsu", "chu mạt", "Weekend", "週 week + 末 end"]
+    ],
+    [
+      ["土", "ド / つち", "do / tsuchi", "thổ", "Earth, soil", "The ground under your feet."],
+      ["土星", "どせい", "dosei", "thổ tinh", "Saturn", "The planet behind 土曜日"]
     ]
   ]
 }
