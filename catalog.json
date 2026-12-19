@@ -1035,6 +1035,10 @@
     [
       ["土", "ド / つち", "do / tsuchi", "thổ", "Earth, soil", "The ground under your feet."],
       ["土星", "どせい", "dosei", "thổ tinh", "Saturn", "The planet behind 土曜日"]
+    ],
+    [
+      ["語", "ゴ / かた(る)", "go / kata(ru)", "ngữ", "Word, language", "Speech 言 + 吾 (sound)."],
+      ["語学", "ごがく", "gogaku", "ngữ học", "Language study", "フランス語で日本語を学ぶ: learn Japanese through French"]
     ]
   ]
 }
