@@ -465,7 +465,8 @@
       ["大地", "だいち", "daichi", "đại địa", "The earth", ""],
       ["大空", "おおぞら", "ōzora", "đại không", "The wide sky", ""],
       ["大胆", "だいたん", "daitan", "đại đảm", "Bold", ""],
-      ["大人", "おとな", "otona", "đại nhân", "Adult", ""]
+      ["大人", "おとな", "otona", "đại nhân", "Adult", ""],
+      ["大豆", "だいず", "daizu", "đại đậu", "Soybean", "豆 read ず here"]
     ],
     [
       ["素", "ソ・ス", "so, su", "tố", "Plain, element", "Raw silk, before the dye."],
@@ -1047,6 +1048,10 @@
     [
       ["野", "ヤ / の", "ya / no", "dã", "Field, wild", "里 (village) + 予 (sound)."],
       ["野菜", "やさい", "yasai", "dã thái", "Vegetables", "野 field + 菜 greens: 'field greens'"]
+    ],
+    [
+      ["豆", "トウ / ズ / まめ", "tō / zu / mame", "đậu", "Bean", "A picture of a footed dish, borrowed for 'bean'."],
+      ["豆腐", "とうふ", "tōfu", "đậu hũ", "Tofu", "豆 bean + 腐 (curdled)"]
     ]
   ]
 }
