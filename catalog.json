@@ -1192,6 +1192,20 @@
     [
       ["難", "ナン / むずか(しい)", "nan / muzuka(shii)", "nan, nạn", "Difficult", "The bird (隹) at its right is still there."],
       ["難読", "なんどく", "nandoku", "nan độc", "Hard to read", "Said of names that even Japanese people misread."]
+    ],
+    [
+      ["線", "せん", "sen", "tuyến", "line", "銀座線 Ginza-sen: every train line's name ends with it"],
+      ["線路", "せんろ", "senro", "tuyến lộ", "railway track", "The same two kanji as 路線, turned round"]
+    ],
+    [
+      ["路", "ろ", "ro", "lộ", "road, way", "The 路 of 道路 (dōro), road"],
+      ["路線", "ろせん", "rosen", "lộ tuyến", "train or bus line", "The route on the map; 線路 is the track on the ground"],
+      ["路線図", "ろせんず", "rosenzu", "lộ tuyến đồ", "line map", "The colored map above the train doors"]
+    ],
+    [
+      ["終", "しゅう", "shū", "chung", "end", "終わり (owari), the end"],
+      ["終点", "しゅうてん", "shūten", "chung điểm", "last stop", "Both ends of the map; the train turns round there"],
+      ["終電", "しゅうでん", "shūden", "chung điện", "last train of the night", "Miss it and it is a taxi or a manga café"]
     ]
   ]
 }
