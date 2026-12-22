@@ -1,0 +1,209 @@
+s|田町|13|paddy|Des rizières, 田, devenues une ville de marchands, 町. Tout est dans le nom.
+s|高輪ゲートウェイ|13|gate|Ouverte en 2020. Le public avait voté pour Takanawa ; ce nom-ci n'était que 130e !
+s|新大久保|13|chili|Le quartier coréen de Tokyo : musique, épices et cosmétiques.
+s|大塚|13|train|Le vieux tramway Arakawa passe encore juste devant la gare.
+s|西日暮里|13|dusk|Ouverte en 1971, elle resta la plus jeune gare de la boucle Yamanote jusqu'en 2020.
+s|末広町|13|fan|« Qui s'élargit vers le bout », comme un éventail : un nom de bonheur.
+s|浅草|13|subway|Le premier métro d'Asie partit d'ici en 1927, pour aller à Ueno.
+s|東京|13|station|Sa façade de briques rouges, dessinée par Tatsuno Kingo, date de 1914.
+s|渋谷|13|crossroads|Devant la gare, jusqu'à 3 000 personnes traversent à chaque feu vert, dit-on.
+s|新宿|13|station|Plus de 200 sorties et plus de trois millions de voyageurs par jour. Bonne chance !
+s|雑司が谷|13|book|L'écrivain Natsume Sōseki repose dans son grand cimetière, sous les arbres.
+s|護国寺|13|temple|« Le temple qui protège le pays », fondé en 1681 par le shogun Tsunayoshi pour sa mère.
+s|茗荷谷|13|ginger|La vallée du myōga, un cousin du gingembre dont on mange le bourgeon rose.
+s|後楽園|13|baseball|« Se réjouir après le peuple ». Le jardin date de 1629, le Tokyo Dome de 1988.
+s|本郷三丁目|13|shop|« Jusqu'à Kaneyasu, c'est Edo » : un vieux poème fixait ici la limite de la ville.
+s|御成門|13|gate|La porte par où passait le shogun quand il allait au temple Zōjō-ji.
+s|大門|13|gate|La grande porte du temple Zōjō-ji. Elle est toujours là, au milieu de la rue.
+s|汐留|13|wavey|Une digue y retenait la marée. Plus tard, la première gare du Japon s'y installa.
+s|溜池山王|13|pond|溜池 : un réservoir d'eau d'Edo, disparu. 山王 : le sanctuaire voisin, gardé par des singes.
+s|国会議事堂前|13|flag|Devant le bâtiment de la Diète, le parlement, terminé en 1936.
+s|桜田門|13|snow|Une porte du château. En 1860, un ministre y fut attaqué par des rōnin, sous la neige.
+s|三越前|13|shopping|Le grand magasin Mitsukoshi paya la construction. La station porte donc son nom.
+s|小伝馬町|13|horse|伝馬 : les chevaux de poste. Ici, on relayait les messages du shogun.
+s|水天宮前|13|baby|Devant Suitengū : on y prie pour une naissance facile.
+s|清澄白河|13|coffee|Deux quartiers réunis en un seul nom de station. Aujourd'hui, le coin des cafés.
+s|曳舟|13|boat|« Tirer la barque » : on tirait les bateaux à la corde, depuis la rive.
+s|柴又|13|hat|Le village de Tora-san, le vagabond au grand cœur du cinéma japonais.
+s|亀有|13|turtle|Autrefois Kame-nashi, « pas de tortue ». Mauvais présage : on changea pour « il y a des tortues » !
+s|西新井|13|well|« Le nouveau puits de l'ouest » : le moine Kūkai l'aurait fait jaillir en priant.
+s|入谷|13|asagao|En juillet, la fête des belles-de-jour remplit la rue de fleurs bleues.
+s|湯島|13|study|Les étudiants viennent y prier Tenjin avant leurs examens.
+s|王子|13|fox|Le « prince » est un dieu venu de Kumano. La nuit du 31 décembre, les renards défilent.
+s|赤羽|13|feather|« Plumes rouges » ? Non : c'était 赤埴, la terre d'argile rouge.
+s|光が丘|13|sunny|Un aérodrome, puis des logements américains, puis cette « colline de lumière ».
+s|石神井公園|13|well|石神井 : un dieu de pierre, trouvé en creusant un puits.
+s|大泉学園|13|school|Une université devait venir ici. Elle n'est jamais venue, mais le nom est resté.
+s|国立|13|station|Entre 国分寺 et 立川 : on prit un kanji à chaque voisine. 国 + 立 !
+s|国分寺|13|temple|En 741, l'empereur voulut un temple d'État dans chaque province. Voici celui de Musashi.
+s|府中|13|horse|Le centre du gouvernement de l'ancienne province de Musashi.
+s|調布|13|sew|調 l'impôt, 布 la toile : on payait l'impôt en tissu, blanchi dans la rivière Tama.
+s|成城学園前|13|school|Un quartier bâti autour d'une école, qui s'installa ici en 1925.
+s|豪徳寺|13|luckycat|Un temple rempli de chats qui lèvent la patte : ici serait né le maneki-neko.
+s|等々力|13|waterfall|« Todoroki » : le grondement d'une cascade, dans la seule gorge des 23 arrondissements.
+s|九品仏|13|buddha|Neuf statues d'Amida, pour les neuf degrés du paradis.
+s|田園調布|13|garden|Une cité-jardin à l'anglaise, dessinée dans les années 1920 avec des rues en éventail.
+s|学芸大学|13|university|L'université est partie en 1964. Le nom de la gare, lui, est resté.
+s|都立大学|13|university|L'université est partie en 1991. Le nom de la gare, lui, est resté.
+s|祐天寺|13|ghost|Le temple de Yūten, un moine célèbre pour calmer les fantômes.
+s|中目黒|13|cherry|En avril, 800 cerisiers se penchent au-dessus de la rivière Meguro.
+s|用賀|13|pray|Le nom viendrait de « yoga » ! Un lieu de méditation bouddhiste se trouvait ici.
+s|戸越銀座|13|bricks|Après le séisme de 1923, elle pava sa rue avec des briques de Ginza : le premier « petit Ginza ».
+s|洗足池|13|pond|Le moine Nichiren s'y serait lavé les pieds, d'où 洗 laver + 足 pied.
+s|大森|13|shell|En 1877, l'Américain Morse vit des coquilles par la fenêtre du train : un site préhistorique !
+s|蒲田|13|gyoza|Des gyōza « avec des ailes » croustillantes, et des bains à l'eau noire.
+s|勝どき|13|bridge|« Le cri de victoire », souvenir de la guerre russo-japonaise, en 1905.
+s|豊洲|13|tuna|Le grand marché aux poissons a quitté Tsukiji pour venir ici, en 2018.
+s|木場|13|saw|« Le lieu du bois » : les marchands y faisaient flotter les troncs.
+s|八丁堀|13|police|Un canal long de huit chō, environ 870 m. Les policiers d'Edo vivaient autour.
+s|京橋|13|bridge|Le premier pont en quittant Nihonbashi, sur la route de Kyō, la capitale.
+s|麻布十番|13|canned|« Le numéro dix » : peut-être la dixième équipe des travaux de la rivière. On en discute encore.
+s|白金台|13|money|白金 : l'argent, pas le platine. Un homme très riche y aurait vécu.
+s|神楽坂|13|flute|Depuis cette pente, on entendait kagura, la musique des dieux. Plus tard, le petit Paris.
+s|早稲田|13|paddy|« La rizière du riz précoce ». Son université est née en 1882.
+s|鷺ノ宮|13|heron|Un sanctuaire dont les arbres étaient pleins de hérons.
+s|聖蹟桜ヶ丘|13|rabbit|聖蹟 : l'empereur Meiji y venait chasser le lapin.
+s|飛鳥山|13|cherry|Vers 1720, le shogun Yoshimune y planta des cerisiers pour que le peuple s'amuse.
+s|鬼子母神前|13|oni|Une ogresse qui volait les enfants, devenue leur protectrice.
+s|面影橋|13|mirror|« Le pont du reflet » : une jeune femme s'y serait regardée dans l'eau.
+s|千駄ケ谷|13|shogi|La maison du shōgi est ici, et le grand stade national à deux pas.
+s|高田馬場|13|archery|« Terrain à chevaux » : les samouraïs s'y entraînaient au tir à l'arc à cheval.
+s|大阪|27|bigcity|Les trains disent Ōsaka, le métro dit Umeda : un seul lieu, deux noms.
+s|京橋|27|bridge|La vieille route vers Kyoto commençait à ce pont.
+s|森ノ宮|27|bird|Un sanctuaire où l'on aurait élevé des pies, cadeau venu de Corée.
+s|玉造|27|gem|« Fabriquer des perles » : des artisans y taillaient les magatama, bijoux en forme de virgule.
+s|桃谷|27|peach|Tout était planté de pêchers. Il ne reste que le nom.
+s|福島|27|boat|« Île du bonheur ». La légende dit qu'elle s'appelait d'abord « île des affamés ».
+s|天下茶屋|27|tea|Hideyoshi, maître de « tout ce qui est sous le ciel », s'y arrêtait pour le thé.
+s|日本橋|27|bridge|Mêmes kanji qu'à Tokyo, mais ici on lit Nippon-bashi, avec fierté.
+s|今宮戎|27|fishing|En janvier, on court prier Ebisu, le dieu rieur des bonnes affaires.
+s|天神橋筋六丁目|27|shopping|Au bout de la plus longue galerie marchande du Japon : 2,6 km de boutiques.
+s|千里中央|27|house|Au cœur de Senri, la première grande ville nouvelle du Japon.
+s|万博記念公園|27|sun|La Tour du Soleil de Tarō Okamoto est restée là depuis l'Exposition de 1970.
+s|関西空港|27|plane|Un aéroport sur une île artificielle, qui s'enfonce encore un peu chaque année.
+s|中之島|27|rose|Une île entre deux rivières, avec la mairie, des musées et des roses.
+s|北浜|27|money|Le quartier de la Bourse d'Osaka.
+s|京都|26|station|Sa gare de verre et d'acier, ouverte en 1997, a fait crier la vieille ville.
+s|清水五条|26|bridge|Sur le pont de Gojō, le jeune Yoshitsune aurait battu le géant Benkei.
+s|三条|26|bridge|Le bout de la route du Tōkaidō : 53 relais depuis Edo.
+s|出町柳|26|turtle|Deux rivières se rejoignent. On les traverse en sautant sur des tortues de pierre.
+s|太秦広隆寺|26|sew|太秦 se lit Uzumasa : le clan Hata, des tisserands venus du continent.
+s|帷子ノ辻|26|kimono|帷子 : un kimono d'été sans doublure. Plusieurs légendes se disputent ce carrefour.
+s|一乗寺|26|sword|Miyamoto Musashi y affronta l'école Yoshioka. Aujourd'hui, c'est la rue des ramen.
+s|鞍馬|26|tengu|Un tengu y aurait appris le sabre au jeune Yoshitsune.
+s|貴船口|26|river|Plus haut, Kifune, dieu de l'eau. L'été, on dîne au-dessus du torrent.
+s|蹴上|26|horse|« Coup de pied » : un cheval y aurait éclaboussé Yoshitsune de boue.
+s|醍醐|26|milk|La crème la plus fine, image de la vérité bouddhique. 醍醐味 : le vrai plaisir d'une chose.
+s|六地蔵|26|monk|Six statues de Jizō gardaient les six routes qui sortent de Kyoto.
+s|大須観音|23|incense|Un temple, entouré de friperies et de boutiques d'électronique.
+s|覚王山|23|buddha|« Le roi de l'éveil » : un temple y garde des reliques du Bouddha, cadeau du Siam.
+s|有松|23|yukata|Son shibori, un tissu noué puis teint, s'y vend depuis 400 ans.
+s|桜木町|14|steamtrain|La toute première gare de Yokohama, en 1872.
+s|馬車道|14|horse|La rue des calèches. On y vendit la première glace du Japon.
+s|生麦|14|wheat|En 1862, des samouraïs y tuèrent un marchand anglais. Une petite guerre suivit.
+s|金沢八景|14|sailboat|« Les huit vues de Kanazawa », choisies sur un modèle chinois.
+s|灘|28|sake|Une grande part du saké japonais vient de cette côte.
+s|舞子公園|28|footbridge|Au pied du pont d'Akashi, longtemps le plus long pont suspendu du monde.
+s|大通|1|garden|Un parc long de 1,5 km. À l'origine, il devait arrêter les incendies.
+s|すすきの|1|night|L'herbe susuki, ou le nom d'un fonctionnaire, Susuki. Le plus grand quartier de nuit du nord.
+s|真駒内|1|river|De l'aïnou : une rivière qui coule au fond, derrière.
+s|中洲川端|40|yatai|Au bord de l'eau, des petites cuisines roulantes servent le ramen jusque tard.
+s|唐人町|40|harbor|« La ville des gens de Chine », au temps du commerce avec le continent.
+s|宮島口|34|torii|Le bateau pour l'île sacrée part d'ici.
+s|犬吠|12|dog|« Le chien aboie » : celui de Yoshitsune aurait pleuré son maître ici sept jours.
+s|親不知|15|cliff|« Ignorer ses parents » : sur ces falaises, on ne pensait plus qu'à sauver sa vie.
+s|特牛|35|cow|Se lit Kottoi, un gros taureau. Une des gares les plus difficiles à lire du Japon.
+s|大歩危|36|cliff|« Dangereux d'y marcher à grands pas ». La gare voisine : Koboke, à petits pas !
+s|小歩危|36|cliff|« Dangereux, même à petits pas ». La gare voisine : Ōboke, à grands pas !
+s|半家|39|clown|Se lit Hage… exactement comme « chauve ».
+s|学|36|study|Une gare au nom d'« étude » : on y achète un ticket porte-bonheur pour les examens.
+s|南蛇井|10|question|Nanjai : en japonais, ça sonne comme « mais qu'est-ce que c'est ? »
+s|長万部|1|crab|Un nom d'origine aïnoue. On y mange un célèbre riz au crabe.
+s|網走|1|iceberg|Un nom d'origine aïnoue. En février, la glace arrive de Sibérie.
+s|信楽|25|tanuki|Des tanuki de terre cuite partout : c'est ici qu'on les fabrique.
+c|枚方|27|question|枚 ne se lit hira qu'ici ou presque : même des Japonais disent « Maikata ».
+c|茨木|27|oni|Le pays d'Ibaraki-dōji, un ogre à qui un samouraï coupa le bras.
+c|池田|27|ramen|En 1958, Andō Momofuku y inventa la nouille instantanée.
+c|岸和田|27|mikoshi|En septembre, des chars de quatre tonnes prennent les virages en courant.
+c|明石|28|clock|Le méridien 135° passe ici : c'est lui qui donne l'heure à tout le Japon.
+c|宝塚|28|theater|Un théâtre où tous les rôles sont joués par des femmes, depuis 1914.
+c|西宮|28|baseball|Le stade Kōshien, rêve de tous les lycéens qui jouent au baseball.
+c|豊岡|28|crane|Les cigognes avaient disparu du Japon. C'est ici qu'elles sont revenues.
+c|赤穂|28|salt|Le pays des 47 rōnin, et du sel de mer.
+c|夕張|1|melon|Son melon orange : les deux premiers de l'année se vendent parfois au prix d'une voiture.
+c|富良野|1|violet|Un nom d'origine aïnoue. En juillet, les collines sont violettes de lavande.
+c|根室|1|sunny|Tout à l'est : ici, le soleil se lève avant le reste du pays.
+c|遠野|3|kappa|Le pays des kappa et des vieux contes, recueillis par Yanagita Kunio en 1910.
+c|花巻|3|star|Le pays de Miyazawa Kenji, poète, paysan et auteur du « Train de la Voie lactée ».
+c|気仙沼|4|tuna|Le grand port de la bonite, relevé après le tsunami de 2011.
+c|天童|6|shogi|Presque toutes les pièces de shōgi du Japon sont taillées ici.
+c|喜多方|7|ramen|Ici, on mange du ramen dès le petit déjeuner.
+c|結城|8|sew|Une soie filée à la main, légère, qui demande des mois de travail.
+c|益子|9|vase|Une poterie simple et belle, celle de Hamada Shōji et de l'art populaire.
+c|高崎|10|daruma|La plupart des daruma du Japon y sont peints, à la main.
+c|富岡|10|factory|En 1872, un Français, Paul Brunat, y installa la première filature moderne de soie.
+c|秩父|11|fire|En décembre, une fête de nuit : chars, tambours et feux d'artifice.
+c|草加|11|senbei|La capitale du senbei, le biscuit de riz à la sauce soja.
+c|野田|12|soy|La ville de la sauce soja. Par endroits, l'air la sent.
+c|浦安|12|castle|Le Disneyland « de Tokyo » est ici… à Chiba.
+c|銚子|12|sake|Une cruche à saké : la bouche du fleuve en aurait la forme.
+c|横須賀|14|spoon|Le curry de la marine, servi le vendredi pour savoir quel jour on est en mer.
+c|燕|15|spoon|Des cuillères et des fourchettes pour les tables du monde entier.
+c|小千谷|15|koi|Les carpes de couleur, les koi, sont nées dans les villages de ces montagnes.
+c|糸魚川|15|gem|Du jade, et la grande faille qui coupe le Japon en deux.
+c|魚津|16|squid|Des mirages sur la mer, et au printemps des calmars qui brillent.
+c|輪島|17|plate|Des laques de plus de cent étapes. La ville se relève du séisme de 2024.
+c|諏訪|20|tree|Tous les six ans, des hommes dévalent une colline à cheval sur un tronc sacré.
+c|安曇野|20|wasabi|De l'eau de neige fondue, et les plus grands champs de wasabi du pays.
+c|塩尻|20|salt|« Le bout du sel » : le sel des deux mers se rencontrait ici, à dos de bœuf.
+c|関|21|knife|Des forgerons de sabres depuis 700 ans, et maintenant de couteaux.
+c|下呂|21|onsen|Une des trois plus belles eaux chaudes du Japon, disait un savant d'Edo.
+c|焼津|22|flame|Le héros Yamato Takeru y brûla l'herbe pour échapper au feu. Aujourd'hui, port du thon.
+c|下田|22|boat|Les « navires noirs » de Perry y jetèrent l'ancre en 1854.
+c|瀬戸|23|plate|La vaisselle se dit setomono, « chose de Seto », dans tout l'est du pays.
+c|常滑|23|kyusu|Des théières de terre rouge et des chats porte-bonheur.
+c|犬山|23|castle|Un petit château de bois, l'un des plus anciens encore debout.
+c|岡崎|23|castle|Tokugawa Ieyasu est né dans son château, en 1543.
+c|伊賀|24|ninja|Une des deux terres des ninjas.
+c|甲賀|25|shuriken|L'autre terre des ninjas, rivale d'Iga. On lit Kōka, sans g !
+c|松阪|24|beef|Un bœuf si fondant qu'on lui servait de la bière, dit-on.
+c|明日香|29|ruins|Une capitale d'avant Nara. Des tombes peintes dorment sous les rizières.
+c|吉野|29|cherry|Trente mille cerisiers couvrent la montagne, du bas jusqu'en haut.
+c|境港|31|ghost|Plus de 170 statues de yōkai : le dessinateur Mizuki Shigeru a grandi ici.
+c|松江|32|ghost|Lafcadio Hearn y écouta sa femme raconter des histoires de fantômes.
+c|備前|33|jarpot|Une poterie sans émail, cuite plus de dix jours au feu de bois.
+c|岩国|35|bridge|Le pont Kintai : cinq arches de bois, sans un clou dans les arches, dit-on.
+c|丸亀|37|fan|Neuf éventails ronds sur dix sont fabriqués ici.
+c|今治|38|flower|La ville des serviettes de bain, blanches et douces.
+c|柳川|40|boat|On la visite en barque, sous les saules. Puis on mange de l'anguille.
+c|久留米|40|ramen|Le ramen tonkotsu, au bouillon d'os, y serait né en 1937.
+c|唐津|41|vase|« Le port vers la Chine ». Ses bols plaisent aux maîtres de thé.
+c|伊万里|41|vase|La porcelaine partait de ce port : l'Europe l'appela « Imari ».
+c|有田|41|vase|Un potier venu de Corée y trouva l'argile blanche : la porcelaine japonaise était née.
+c|平戸|42|boat|Les Hollandais y ouvrirent leur premier comptoir, en 1609.
+c|中津|44|karaage|La ville du karaage, le poulet frit, avec des dizaines de boutiques.
+c|高千穂|45|valley|Les dieux y seraient descendus du ciel. On y danse la nuit pour eux.
+c|指宿|46|sandybeach|On s'y fait enterrer dans le sable, chauffé par le volcan.
+w|谷町|27|sumo|Un médecin d'ici soignait les sumos sans se faire payer. Un mécène s'appelle encore tanimachi.
+w|堂島|27|rice|En 1730, on y vendait le riz futur : le premier marché à terme du monde.
+w|向島|13|boat|« L'île d'en face », vue d'Asakusa, de l'autre côté de la rivière.
+w|定山渓|1|onsen|Le moine Jōzan y soigna les gens avec l'eau chaude.
+w|上京|26|king|上 : le haut de la ville, côté palais. 中京 est au milieu, 下京 en bas.
+w|左京|26|king|« La gauche »… à droite sur la carte ! C'est la gauche de l'empereur, assis face au sud.
+w|右京|26|king|« La droite »… à gauche sur la carte ! L'empereur, assis au nord, regardait vers le sud.
+w|桶狭間|23|storm|En 1560, sous l'orage, Nobunaga y battit une armée bien plus grande que la sienne.
+w|中央|13|fishmonger|Hán Việt : trung ương. Ginza, Nihonbashi et Tsukiji sont dans cet arrondissement.
+w|大田|13|plane|大森 + 蒲田 = 大田 : un kanji de chaque quartier, en 1947.
+w|豊島|13|owl|Ikebukuro est son centre, et ses hiboux sont partout.
+w|荒川|13|train|« La rivière sauvage ». Le dernier vieux tramway de la ville le traverse.
+w|足立|13|walk|Un arrondissement populaire du nord, entre deux grandes rivières.
+w|北|13|cherry|« Le nord », tout simplement. Le parc d'Asukayama est ici.
+w|神楽坂|13|flute|Des ruelles de geisha, des pavés et beaucoup de restaurants français.
+w|月島|13|grill|Une île gagnée sur la mer. On y mange le monjayaki.
+w|浪速|27|wavey|« Vagues rapides » : une autre façon d'écrire Naniwa, le vieux nom d'Osaka.
+w|此花|27|plum|D'un vieux poème : « ces fleurs qui s'ouvrent au port de Naniwa ».
+w|天王寺|27|temple|Raccourci de Shitennō-ji, fondé en 593 par le prince Shōtoku.
+w|住吉|27|bridge|Le grand sanctuaire Sumiyoshi, dieu des marins, a donné son nom.
+w|大正|27|factory|Un pont de l'ère Taishō. Beaucoup de familles d'Okinawa vivent ici.
+w|伏見|26|barrel|Une eau très douce, donc un saké très doux.
+s|野田|27|wisteria|Ses glycines étaient si célèbres que Hideyoshi serait venu les voir.

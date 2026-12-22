@@ -1,0 +1,350 @@
+鍛冶|Ici travaillaient les forgerons : chaque métier avait sa rue.
+大工|La rue des charpentiers, au temps des métiers groupés.
+呉服|On y vendait des tissus à kimono.
+両替|Les changeurs : on y pesait l'or et l'argent.
+紺屋|Les teinturiers d'indigo, bleus jusqu'aux coudes.
+魚屋|La rue des marchands de poisson.
+材木|Le quartier du bois, au bord de l'eau pour le flotter.
+塩屋|On y faisait ou vendait le sel.
+米屋|La rue des marchands de riz.
+油小路|La ruelle de l'huile, celle des lampes.
+瓦町|Les tuiliers.
+瓦屋|Le tuilier.
+茶屋|Une maison de thé pour les voyageurs.
+博労|Les marchands de chevaux.
+馬場|Un terrain où les samouraïs montaient à cheval.
+弓|Le quartier des archers ou des faiseurs d'arcs.
+鉄砲|Les fusils et les armuriers.
+鷹匠|Les fauconniers du seigneur logeaient ici.
+同心|De petits samouraïs, un peu la police d'Edo.
+侍|Le quartier des samouraïs.
+大手町|Devant ōte-mon, la grande porte du château.
+大手|大手 : l'entrée principale d'un château.
+城下|Au pied du château : la ville de son seigneur.
+本丸|Le cœur du château.
+二の丸|La deuxième enceinte du château.
+三の丸|La troisième enceinte du château.
+丸の内|À l'intérieur de l'enceinte du château.
+堀|堀 : un fossé, souvent celui d'un château.
+濠|La douve d'un château.
+御所|Près d'un palais où vécut un empereur.
+御門|Une porte impériale ou seigneuriale.
+門前|Un quartier né devant un temple, pour ses pèlerins.
+寺町|On groupait les temples dans une seule rue.
+寺|Souvent, un temple a donné son nom au lieu.
+宮前|Devant le sanctuaire.
+宮|Souvent, un sanctuaire shintō a donné le nom.
+八幡|Hachiman, dieu des guerriers, a plus de 7 000 sanctuaires.
+稲荷|Inari, dieu du riz : cherchez les renards de pierre.
+天神|Tenjin, le savant exilé devenu dieu des études.
+天満|Pour Tenjin, dieu des études.
+観音|Kannon, celle qui entend les cris du monde.
+薬師|Le Bouddha qui soigne.
+地蔵|Jizō, petit moine de pierre, protège enfants et voyageurs.
+不動|Fudō, dieu sévère entouré de flammes.
+弁天|Benten, déesse de la musique, vit près de l'eau.
+大師|Pour le moine Kūkai, le plus souvent.
+明神|Un dieu du pays, honoré depuis longtemps.
+権現|Un Bouddha venu sous la forme d'un dieu japonais.
+神田|La rizière d'un sanctuaire.
+御影|L'image sacrée, ou le granit de Kobe.
+鳥居|Le torii : la porte du monde des dieux.
+新田|Une rizière neuve, gagnée à l'époque d'Edo.
+新開|Une terre ouverte plus tard que le reste.
+新地|Un terrain neuf, souvent gagné sur l'eau.
+開|Une terre défrichée.
+本郷|Le premier village, avant ses voisins.
+本町|Le quartier principal, le plus ancien.
+元町|Le quartier d'origine.
+今|今 : un lieu « de maintenant »… il y a des siècles.
+古|古 : ici, c'est l'ancien.
+新|新 : un nouveau lieu, à côté de l'ancien.
+市場|Jadis, un marché se tenait ici.
+八日市|Marché les jours finissant par 8.
+四日市|Marché les jours finissant par 4.
+五日市|Marché les jours finissant par 5.
+十日市|Marché les jours finissant par 10.
+廿日市|Marché le vingtième jour du mois.
+六日市|Marché les jours finissant par 6.
+二日市|Marché les jours finissant par 2.
+七日市|Marché les jours finissant par 7.
+三日市|Marché les jours finissant par 3.
+市|Souvent la trace d'un vieux marché.
+宿|Un relais où dormaient les voyageurs.
+駅|駅 : jadis, le relais où l'on changeait de cheval.
+街道|Sur une vieille grande route.
+追分|Ici la route se séparait en deux.
+辻|辻, kanji né au Japon : route + croix.
+峠|峠, kanji né au Japon : montagne, monter, descendre.
+関|Une barrière contrôlait les voyageurs.
+番所|Un poste de garde.
+一里|Une borne tous les 4 km guidait les marcheurs.
+渡|On passait la rivière en barque.
+津|津 : un port, sur la mer ou la rivière.
+湊|Un vieux mot pour le port.
+泊|Les bateaux y passaient la nuit.
+船|Le bateau : ici, l'eau était la route.
+舟|La barque : ici, l'eau était la route.
+浜|La plage, et souvent des pêcheurs.
+浦|Une petite baie abritée.
+塩|Le sel : on faisait sécher l'eau de mer.
+網|Un village de filets et de pêcheurs.
+磯|Un rivage de rochers.
+潟|Une lagune derrière le sable.
+灘|Une mer difficile pour les bateaux.
+鳴|Un lieu où l'eau, ou la terre, gronde.
+滝|Une cascade, souvent sacrée.
+淵|L'eau profonde, où vivent les kappa.
+瀬|L'endroit où la rivière court, peu profonde.
+川原|Le lit de galets d'une rivière.
+河原|Le lit de galets d'une rivière.
+落合|Deux rivières se rencontrent.
+河内|Une terre entourée par la rivière.
+中島|Une île au milieu de la rivière.
+島|Souvent une île de rivière, un peu plus haute que l'eau.
+洲|Un banc de sable.
+堤|Une digue contre les crues.
+堰|Un barrage pour les rizières.
+樋|Une conduite d'eau pour les champs.
+井|Un puits ou une source : ici on trouvait l'eau.
+清水|Une source d'eau claire.
+泉|Une source.
+温泉|Un lieu d'eau chaude, où l'on vient se soigner.
+湯|L'eau chaude sort de terre.
+池|Un étang, souvent creusé pour les rizières.
+沼|Une terre humide.
+沢|À l'est, un ruisseau de montagne ; ailleurs, un marais.
+谷|À Tokyo on lit ya, à Osaka tani.
+窪|Un creux du terrain.
+久保|久保 cache 窪, un creux du terrain.
+台|Un nom de hauteur, aimé des quartiers modernes.
+丘|Un nom de colline, à la mode après 1950.
+岡|Une hauteur douce.
+坂|Une pente, avec un nom à elle.
+塚|Un tertre : tombe, borne ou lieu sacré.
+原|Une plaine, jadis de hautes herbes.
+野|Une plaine ouverte.
+森|Un bois, souvent celui d'un sanctuaire.
+林|Un bois près des maisons.
+杉|Le cèdre du Japon, l'arbre des temples.
+松|Le pin : il attend les dieux et reste vert.
+竹|Le bambou : souple et droit.
+梅|Le prunier fleurit le premier, dans le froid.
+桜|On vient ici, ou on venait, pour les cerisiers.
+柳|Le saule aime le bord de l'eau, et les fantômes.
+桐|Le paulownia, emblème du gouvernement.
+桂|Le katsura, l'arbre de la lune.
+楠|Le camphrier vit plus de mille ans.
+樫|Le chêne vert, au bois très dur.
+榎|Le micocoulier marquait les distances sur les routes.
+柏|Ses feuilles enveloppent les gâteaux de la fête des enfants.
+桑|Le mûrier nourrit les vers à soie.
+茶|Le thé, venu de Chine avec les moines.
+藤|La glycine, et le clan Fujiwara.
+菊|Le chrysanthème, fleur de l'empereur.
+菖蒲|L'iris du 5 mai protège les enfants.
+桃|La pêche chasse les démons.
+栗|La châtaigne, goût de l'automne.
+柿|Le kaki, couleur de l'automne.
+梨|La poire japonaise, ronde et pleine d'eau.
+橘|Un petit agrume, symbole d'éternité.
+萩|La fleur de l'automne et de la poésie.
+芦|Les roseaux : le Japon ancien s'appelait « plaine des roseaux ».
+葦|Les roseaux du bord de l'eau.
+蓮|Le lotus naît dans la boue et reste pur.
+麻|Le chanvre, tissu du peuple avant le coton.
+藍|L'indigo, le bleu du Japon.
+稲|Le riz sur pied.
+米|米 : le riz… et l'Amérique, dans les journaux.
+田|Une rizière. Beaucoup de noms viennent d'elle.
+畑|畑, kanji né au Japon : le champ sec, avec le feu.
+畠|畠, kanji né au Japon : le champ blanc, donc sec.
+麦|L'orge et le blé, récoltés au début de l'été.
+豆|Les haricots chassent les démons en février.
+牧|Un pâturage, pour les chevaux ou les bœufs.
+駒|Le cheval, monture des dieux et des samouraïs.
+馬|Le cheval, monture des dieux et des samouraïs.
+牛|Les bœufs tiraient les charrues et les chars.
+犬|Le chien, gardien des naissances heureuses.
+猫|Le chat qui lève la patte appelle la chance.
+鹿|Le cerf, messager des dieux.
+熊|L'ours, dieu de la montagne pour les Aïnous.
+狼|Le loup protégeait les récoltes.
+猿|Le singe, dont le nom veut aussi dire « partir ».
+狐|Le renard, messager d'Inari.
+兎|Le lapin pile le riz sur la lune.
+亀|La tortue vit dix mille ans, dit-on.
+鶴|La grue vit mille ans, dit-on.
+鷹|Un terrain de chasse au faucon.
+鷺|Le héron, blanc dans les rizières.
+雁|Les oies sauvages annoncent l'automne.
+鴨|Le canard, symbole des amoureux.
+千鳥|Les pluviers marchent en zigzag sur la plage.
+鳥|L'oiseau, messager entre le ciel et la terre.
+鯉|La carpe remonte la cascade et devient dragon.
+鮎|Le petit poisson d'été des rivières claires.
+鯛|La daurade, poisson des fêtes.
+鯨|Les villages chassaient jadis la baleine.
+蟹|Le crabe : samouraï vaincu, dit une légende.
+貝|Un amas de coquilles anciennes, peut-être.
+龍|Le dragon commande la pluie.
+竜|Le dragon commande la pluie.
+蛇|Le serpent blanc apporte la richesse.
+鬼|Un démon à cornes, dompté par une légende.
+天狗|Un tengu au long nez, maître de la montagne.
+富士見|D'ici, on voyait le mont Fuji.
+富士|Pour le Fuji, vu de loin ou en petit.
+日吉|Les singes gardent les dieux Hie.
+白山|Pour la montagne sacrée Hakusan.
+愛宕|Atago, le dieu qui protège du feu.
+秋葉|Akiba, le dieu qui protège du feu.
+春日|Kasuga, le grand sanctuaire de Nara.
+住吉|Sumiyoshi, le dieu des marins.
+熊野|Kumano, le grand pèlerinage.
+諏訪|Suwa, dieu du vent et de la chasse.
+鹿島|Kashima, le dieu qui tient les séismes.
+香取|Katori, dieu des sabres.
+伊勢|Pour Ise, la maison de la déesse du soleil.
+出雲|Pour Izumo, où les dieux se réunissent.
+金毘羅|Konpira, gardien des marins.
+祇園|Gion, et ses fêtes contre les épidémies.
+高砂|Le vieux couple de pins : l'amour qui dure.
+万葉|Man'yōshū, le plus vieux recueil de poèmes.
+大和|Yamato, l'ancien nom du Japon.
+武蔵|Musashi, la vieille province de Tokyo.
+相模|Sagami, l'ancienne province de Kanagawa.
+常陸|Hitachi, l'ancienne province d'Ibaraki.
+上総|Kazusa, le centre de Chiba.
+下総|Shimōsa, le nord de Chiba.
+安房|Awa, la pointe sud de Chiba.
+甲斐|Kai, le pays de Takeda Shingen.
+信濃|Shinano, l'ancien nom de Nagano.
+越後|Echigo, le pays d'Uesugi Kenshin.
+越中|Etchū, l'ancien Toyama.
+越前|Echizen : papier, couteaux et crabe.
+加賀|Kaga, le fief du million de koku.
+能登|Noto, la péninsule des laques de Wajima.
+若狭|Wakasa envoyait ses maquereaux à Kyoto.
+美濃|Mino : du papier et des sabres.
+尾張|Owari, le pays de Nobunaga.
+三河|Mikawa, le pays d'Ieyasu.
+遠江|« La mer lointaine » : le lac Hamana, vu de Kyoto.
+駿河|Suruga, au pied du Fuji.
+伊豆|Izu, terre d'exil et de sources chaudes.
+近江|« La mer proche » : le lac Biwa, vu de Kyoto.
+丹波|Tanba : haricots noirs, châtaignes, montagnes.
+丹後|Tango : un crêpe de soie, au bord de la mer.
+但馬|Tajima, d'où vient la race du bœuf de Kobe.
+因幡|Inaba et son lapin blanc de légende.
+石見|Iwami et sa grande mine d'argent.
+播磨|Harima : saké, sauce soja et cuir.
+播州|Harima : saké, sauce soja et cuir.
+備前|Bizen : poterie sans émail et sabres.
+備中|Bitchū, au cœur d'Okayama.
+備後|Bingo : tatamis et indigo.
+安芸|Aki, l'ancienne Hiroshima.
+長門|Nagato, au bout de Honshū.
+紀伊|Kii, le pays des forêts et des pèlerins.
+和泉|Izumi, au sud d'Osaka.
+摂津|Settsu, le port de l'ancienne Osaka.
+阿波|Awa : indigo et danse d'été.
+讃岐|Sanuki, l'autre nom des udon.
+伊予|Iyo : mandarines et vieux onsen.
+土佐|Tosa : bonite grillée et samouraïs têtus.
+筑前|Chikuzen, le nord de Fukuoka.
+筑後|Chikugo, le sud de Fukuoka.
+肥前|Hizen, le pays de la porcelaine.
+肥後|Higo, l'ancien Kumamoto.
+豊前|Buzen, entre Fukuoka et Ōita.
+豊後|Bungo, l'ancien Ōita.
+薩摩|Satsuma, le clan qui fit tomber le shogun.
+大隅|Ōsumi, la péninsule face au Sakurajima.
+陸奥|Mutsu, « l'intérieur des terres », tout au nord.
+飛騨|Hida, le pays des charpentiers.
+運河|Un canal pour les bateaux de marchandises.
+空港|空 le ciel + 港 le port : l'aéroport.
+公園|Hán Việt : công viên. Le même mot que le parc !
+大学|Hán Việt : đại học. Le même mot !
+中央|Hán Việt : trung ương. Le même mot !
+動物園|Hán Việt : động vật viên, le jardin des animaux.
+病院|Hán Việt : bệnh viện. Le même mot !
+市役所|La mairie de la ville.
+競馬場|L'hippodrome : ici on parie sur les chevaux.
+球場|Le stade de baseball.
+団地|Les grands immeubles des années 1960.
+金|L'or, ou le fer : 金 disait tous les métaux.
+銀|L'argent.
+鉄|Le fer.
+石|La pierre.
+岩|Un gros rocher, parfois un dieu.
+砂|Le sable de la rivière ou de la mer.
+赤|Une terre rouge, ou un sanctuaire peint.
+黒|Une terre ou une forêt sombre.
+白|白 : pur, dans le shintō.
+青|青 disait à la fois bleu et vert.
+緑|Le vert, mot aimé des quartiers neufs.
+光|Un nom d'espoir, choisi à l'époque moderne.
+希望|L'espoir : un nom choisi après la guerre.
+平和|La paix : un nom choisi après la guerre.
+旭|Le soleil levant, un nom de bon augure.
+朝日|Le soleil du matin, un nom de bon augure.
+栄|Un nom de vœu : que le lieu prospère !
+富|Un vœu de richesse.
+福|Un vœu de bonheur.
+寿|Un vœu de longue vie.
+幸|Un vœu de bonheur.
+吉|Un vœu de chance. Il remplace parfois 葦, le roseau.
+宝|Un vœu de trésor.
+美|Un joli kanji, souvent choisi pour le son.
+千代|« Mille générations » : que cela dure !
+万代|« Dix mille générations » : que cela dure !
+八|八 s'ouvre vers le bas : un chiffre de chance.
+北|Au nord du lieu principal.
+南|Au sud du lieu principal.
+東|À l'est du lieu principal.
+西|À l'ouest du lieu principal.
+上|En haut, ou vers la capitale.
+下|En bas, ou loin de la capitale.
+中|Au milieu des autres.
+奥|Au fond, là où la route finit.
+口|L'entrée de la vallée ou de la montagne.
+崎|Un cap qui avance dans l'eau.
+岬|Le bout de la terre.
+山|La montagne, maison des dieux.
+川|La rivière, qui donne l'eau aux rizières.
+橋|Un pont, souvent le premier du quartier.
+城|Un château, ou une simple colline fortifiée.
+館|La maison d'un seigneur du Moyen Âge.
+屋敷|La grande maison d'un seigneur.
+屋|屋 : la maison d'un marchand, sa boutique.
+倉|Un grenier à riz ou à trésor.
+蔵|Un entrepôt aux murs épais.
+窯|Le four du potier.
+釜|La marmite : sel, fer ou poterie.
+弥生|Mars dans l'ancien calendrier.
+東雲|Shinonome : le ciel juste avant l'aube.
+雲|Les nuages accrochés à la montagne.
+月|La lune se regarde en septembre.
+星|L'étoile.
+雪|La neige, promesse d'une bonne récolte.
+風|Le vent, dieu qu'il faut calmer avant la récolte.
+雨|La pluie, que l'on demandait au dragon.
+雷|Le dieu du tonnerre.
+鏡|Le miroir, trésor de la déesse du soleil.
+剣|Le sabre, trésor des dieux.
+太刀|Le long sabre des guerriers.
+笠|Le chapeau de paille des marcheurs.
+扇|L'éventail, inventé au Japon.
+琴|Le koto, ou le bruit de l'eau.
+鈴|La clochette appelle le dieu.
+絹|La soie, richesse du Japon moderne.
+糸|Le fil, coton ou soie.
+織|Le tissage.
+染|La teinture.
+紙|Le papier washi, fait d'écorce.
+陶|La poterie.
+酒|Le saké, boisson des dieux.
+味噌|La pâte de soja, chaque région a la sienne.
+桶|Les fabricants de seaux et de tonneaux.
+樽|Les fabricants de tonneaux.
+傘|Les fabricants de parapluies.

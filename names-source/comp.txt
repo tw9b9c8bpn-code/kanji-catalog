@@ -1,0 +1,235 @@
+公園 parc
+温泉 source chaude
+大学 université
+大学前 devant l'université
+中央 centre
+駅前 devant la gare
+市役所 mairie
+市役所前 devant la mairie
+役場前 devant la mairie
+神社 sanctuaire
+神社前 devant le sanctuaire
+大社 grand sanctuaire
+神宮 sanctuaire impérial
+空港 aéroport
+病院 hôpital
+学校 école
+高校 lycée
+高校前 devant le lycée
+中学校 collège
+学園 école, campus
+動物園 zoo
+植物園 jardin botanique
+競馬場 hippodrome
+球場 stade de baseball
+運動公園 parc des sports
+博物館 musée
+美術館 musée d'art
+水族館 aquarium
+団地 grand ensemble
+車庫 dépôt de trains
+信号場 poste de signaux
+温泉口 porte de la source chaude
+八幡 dieu Hachiman
+稲荷 dieu du riz
+天神 dieu Tenjin
+観音 Kannon, la compassion
+大師 grand maître
+弁天 déesse Benten
+地蔵 Jizō, gardien des enfants
+薬師 Bouddha médecin
+不動 Fudō, l'immobile
+鍛冶 forgeron
+大工 charpentier
+呉服 tissu à kimono
+両替 changeur
+新田 rizière gagnée
+新地 terre nouvelle
+新開 terre nouvelle
+新町 ville nouvelle
+本町 quartier principal
+元町 vieux quartier
+大手 grande porte du château
+大手町 devant la grande porte
+城下 pied du château
+本郷 premier village
+高原 plateau
+山脈 chaîne de montagnes
+山地 massif
+高地 hautes terres
+平野 plaine
+半島 péninsule
+諸島 archipel
+群島 archipel
+列島 chaîne d'îles
+海峡 détroit
+水道 chenal
+運河 canal
+国際 international
+中心 centre
+会館 grande salle
+公民館 maison du quartier
+橋本 au pied du pont
+今出 (nom de rue)
+長者 homme riche
+太子 prince impérial
+御前 auguste présence
+御所 palais impérial
+日本 Japon
+太郎 fils aîné
+次郎 deuxième fils
+三郎 troisième fils
+御影 image sacrée
+明神 dieu lumineux
+権現 Bouddha devenu dieu
+白鳥 cygne
+千鳥 pluvier
+飛鳥 vieille capitale Asuka
+大和 vieux nom du Japon
+武蔵 province de Musashi
+相模 province de Sagami
+常陸 province de Hitachi
+下総 province de Shimōsa
+上総 province de Kazusa
+安房 province d'Awa
+甲斐 province de Kai
+信濃 province de Shinano
+越後 province d'Echigo
+越中 province d'Etchū
+越前 province d'Echizen
+加賀 province de Kaga
+能登 province de Noto
+若狭 province de Wakasa
+美濃 province de Mino
+飛騨 province de Hida
+尾張 province d'Owari
+三河 province de Mikawa
+遠江 province de Tōtōmi
+駿河 province de Suruga
+伊豆 province d'Izu
+近江 province d'Ōmi
+山城 province de Yamashiro
+丹波 province de Tanba
+丹後 province de Tango
+但馬 province de Tajima
+因幡 province d'Inaba
+伯耆 province de Hōki
+出雲 province d'Izumo
+石見 province d'Iwami
+播磨 province de Harima
+播州 province de Harima
+美作 province de Mimasaka
+備前 province de Bizen
+備中 province de Bitchū
+備後 province de Bingo
+安芸 province d'Aki
+周防 province de Suō
+長門 province de Nagato
+紀伊 province de Kii
+河内 province de Kawachi
+和泉 province d'Izumi
+摂津 province de Settsu
+阿波 province d'Awa
+讃岐 province de Sanuki
+伊予 province d'Iyo
+土佐 province de Tosa
+筑前 province de Chikuzen
+筑後 province de Chikugo
+肥前 province de Hizen
+肥後 province de Higo
+豊前 province de Buzen
+豊後 province de Bungo
+日向 province de Hyūga
+薩摩 province de Satsuma
+大隅 province d'Ōsumi
+陸奥 province de Mutsu
+陸前 province de Rikuzen
+陸中 province de Rikuchū
+羽前 province d'Uzen
+羽後 province d'Ugo
+磐城 province d'Iwaki
+岩代 province d'Iwashiro
+上野 champ d'en haut
+下野 champ d'en bas
+下町 ville basse
+上町 ville haute
+仲町 quartier du milieu
+中町 quartier du milieu
+横町 rue de côté
+温井 puits chaud
+飛鳥 vieille capitale Asuka
+明日香 vieille capitale Asuka
+海老 crevette
+稲荷 dieu du riz
+愛宕 dieu Atago, contre le feu
+春日 dieux de Kasuga
+日吉 dieux de Hie
+香取 dieu Katori
+太秦 clan Hata, tisserands
+百舌鳥 pie-grièche
+小豆 haricot rouge
+土師 potiers de l'Antiquité
+熱海 mer chaude
+服部 tisserands
+伊達 clan Date, élégance
+弥生 mois de mars
+紅葉 feuilles rouges d'automne
+東雲 ciel d'avant l'aube
+日和 beau temps
+百合 lis
+等々力 grondement de l'eau
+御徒 soldat à pied
+馬喰 marchand de chevaux
+十三 treize
+烏丸 nom de rue de Kyoto
+五十鈴 rivière sacrée d'Ise
+七夕 fête des étoiles
+桔梗 campanule
+菖蒲 iris
+金刀比羅 dieu des marins
+金毘羅 dieu des marins
+百済 ancien royaume de Corée
+高麗 ancien royaume de Corée
+蕎麦 sarrasin, soba
+硫黄 soufre
+達磨 moine Bodhidharma
+琵琶 luth
+対馬 île de Tsushima
+自由 liberté
+市場 marché
+通り rue
+本通 rue principale
+大通 grande avenue
+緑地 espace vert
+総合 général, complet
+体育館 gymnase
+文化 culture
+工業 industrie
+産業 industrie
+工場 usine
+流通 distribution
+貨物 marchandises
+病院前 devant l'hôpital
+研究所 centre de recherche
+競技場 stade
+競輪場 vélodrome
+県庁前 devant la préfecture
+県庁 préfecture
+役場 mairie
+入口 entrée
+出口 sortie
+南口 entrée sud
+北口 entrée nord
+東口 entrée est
+西口 entrée ouest
+湿原 marais
+温泉郷 vallée des sources chaudes
+瀞峡 gorge aux eaux calmes
+遺跡 vestiges, site ancien
+古墳 tombe ancienne, kofun
+天皇 empereur
+哲学 philosophie
+天主堂 église catholique
+離宮 villa impériale
+丁目 bloc numéroté
+衣笠 ombrelle de soie

@@ -1184,6 +1184,14 @@
     [
       ["県", "ケン", "ken", "huyện", "Prefecture", "In Japan a prefecture, in Vietnam a district."],
       ["県庁", "けんちょう", "kenchō", "huyện sảnh", "Prefectural office", ""]
+    ],
+    [
+      ["怪", "カイ / あや(しい)", "kai / aya(shii)", "quái", "Strange, mysterious", "Heart (忄) + 圣: a strange feeling."],
+      ["怪物", "かいぶつ", "kaibutsu", "quái vật", "Monster", ""]
+    ],
+    [
+      ["難", "ナン / むずか(しい)", "nan / muzuka(shii)", "nan, nạn", "Difficult", "The bird (隹) at its right is still there."],
+      ["難読", "なんどく", "nandoku", "nan độc", "Hard to read", "Said of names that even Japanese people misread."]
     ]
   ]
 }

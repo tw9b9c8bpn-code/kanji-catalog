@@ -1,0 +1,68 @@
+名古屋城|なごやじょう|23|castle|Deux dauphins d'or sur le toit, les kinshachi, protègent du feu.
+姫路城|ひめじじょう|28|heron|« Le héron blanc ». Jamais brûlé, jamais pris : un des douze châteaux d'origine.
+松本城|まつもとじょう|20|crow|Un château noir au bord de l'eau, devant les Alpes japonaises.
+彦根城|ひこねじょう|25|calico|Un château d'origine, au bord du lac Biwa. Sa mascotte : un chat casqué.
+松江城|まつえじょう|32|castle|On fait le tour de ses douves en barque, sous des ponts si bas qu'on baisse la tête.
+高知城|こうちじょう|39|castle|Le donjon et le palais du seigneur sont là tous les deux : c'est unique.
+首里城|しゅりじょう|47|dragon|Le palais rouge des rois des Ryūkyū. Brûlé en 2019, il a rouvert le 23 novembre 2026.
+五稜郭|ごりょうかく|1|star|Une forteresse en étoile. Les derniers fidèles du shogun s'y battirent en 1869.
+増上寺|ぞうじょうじ|13|temple|Six shoguns Tokugawa y reposent, au pied de la tour de Tokyo.
+根津神社|ねづじんじゃ|13|torii|Un tunnel de petits torii rouges, et en avril des azalées par milliers.
+亀戸天神|かめいどてんじん|13|wisteria|Un pont rond, et au-dessous des glycines qui tombent jusqu'à l'eau.
+湯島天神|ゆしまてんじん|13|plum|Des milliers de plaquettes de bois : « Faites que je réussisse mon examen ! »
+深大寺|じんだいじ|13|soba|Un temple dans les arbres, entouré de vieilles maisons de soba.
+鶴岡八幡宮|つるがおかはちまんぐう|14|archery|Le cœur de Kamakura. En septembre, on y tire à l'arc à cheval.
+長谷寺|はせでら|14|hydrangea|Une Kannon de bois de 9 m, et des hydrangéas face à la mer.
+円覚寺|えんがくじ|14|bell|Un temple zen fondé après les invasions mongoles, pour les morts des deux camps.
+建長寺|けんちょうじ|14|temple|Le premier grand temple zen du Japon. On y inventa, dit-on, la soupe kenchin.
+華厳の滝|けごんのたき|9|waterfall|97 m d'un seul saut. L'hiver, elle gèle en bleu.
+立石寺|りっしゃくじ|6|cicada|Mille marches. Bashō y écrivit : le cri des cigales entre dans la pierre.
+瑞巌寺|ずいがんじ|4|temple|Le temple de Date Masamune, au bord de la baie de Matsushima.
+諏訪大社|すわたいしゃ|20|tree|Quatre troncs géants entourent le sanctuaire. On les change tous les six ans.
+戸隠神社|とがくしじんじゃ|20|cedar|Une allée de cèdres de 400 ans mène à la porte cachée de la déesse du soleil.
+熱田神宮|あつたじんぐう|23|sword|On y garde l'épée sacrée, l'un des trois trésors de l'empereur. Personne ne la voit.
+豊川稲荷|とよかわいなり|23|fox|Un millier de renards de pierre. Et c'est un temple bouddhiste !
+三保松原|みほのまつばら|22|pinetree|Un ange y accrocha sa robe de plumes à un pin, dit la légende. Avec le Fuji derrière.
+桂離宮|かつらりきゅう|26|garden|Une villa et un jardin si purs que l'architecte Bruno Taut en aurait pleuré.
+西本願寺|にしほんがんじ|26|temple|Hideyoshi donna la terre. Ieyasu, prudent, coupa l'école en deux : ouest et est.
+東本願寺|ひがしほんがんじ|26|rope|Des femmes offrirent leurs cheveux pour tresser les cordes du chantier.
+平等院|びょうどういん|26|phoenix|Le pavillon du Phénix, bâti en 1053, est sur la pièce de 10 yens.
+醍醐寺|だいごじ|26|cherry|En 1598, Hideyoshi y donna la plus grande fête des cerisiers de l'histoire.
+仁和寺|にんなじ|26|cherry|Des cerisiers tardifs et si bas que l'on a les fleurs à hauteur du nez.
+天龍寺|てんりゅうじ|26|dragon|Un dragon au plafond : où que l'on aille, ses yeux vous suivent.
+西芳寺|さいほうじ|26|moss|« Le temple des mousses » : plus de cent espèces. On copie un sutra avant d'entrer.
+建仁寺|けんにんじ|26|thunder|Le plus vieux temple zen de Kyoto, et les dieux du vent et du tonnerre de Sōtatsu.
+北野天満宮|きたのてんまんぐう|26|cow|Le premier sanctuaire de Tenjin. On caresse la tête du bœuf pour devenir savant.
+下鴨神社|しもがもじんじゃ|26|forest|Une forêt très ancienne en pleine ville. Les boulettes mitarashi viendraient de là.
+上賀茂神社|かみがもじんじゃ|26|horse|Deux cônes de sable blanc, où descend le dieu de la foudre.
+貴船神社|きふねじんじゃ|26|lantern|Le dieu de l'eau. On trempe son papier de chance dans la source : l'encre apparaît.
+三千院|さんぜんいん|26|moss|Un jardin de mousse d'où sortent de petits Jizō souriants.
+哲学の道|てつがくのみち|26|cherry|Le philosophe Nishida Kitarō y marchait en pensant, le long du canal.
+延暦寺|えんりゃくじ|25|flame|Une lampe y brûle, dit-on, depuis 1 200 ans, sans jamais s'éteindre.
+石山寺|いしやまでら|25|moon|Murasaki Shikibu y aurait commencé le Dit du Genji, un soir de pleine lune.
+興福寺|こうふくじ|29|buddha|Ashura, trois visages et six bras, avec un regard d'enfant triste.
+唐招提寺|とうしょうだいじ|29|monk|Fondé par Ganjin, moine chinois devenu aveugle après cinq voyages manqués.
+仁徳天皇陵|にんとくてんのうりょう|27|key|Une tombe en forme de serrure, longue de presque 500 m, au milieu de la ville.
+四天王寺|してんのうじ|27|temple|Fondé en 593 par le prince Shōtoku : un des tout premiers temples du pays.
+新世界|しんせかい|27|funfair|Né en 1912, moitié Paris, moitié New York. Aujourd'hui : brochettes frites.
+生田神社|いくたじんじゃ|28|cherry|Les familles qui le servaient, kanbe, ont donné son nom à Kōbe.
+原爆ドーム|げんばくどーむ|34|peace|Il est resté debout après la bombe. On le garde tel quel, pour ne pas oublier.
+栗林公園|りつりんこうえん|37|pinetree|Mille pins taillés à la main, plus de cent ans de travail.
+善通寺|ぜんつうじ|37|monk|Le moine Kūkai, inventeur légendaire des kana, est né ici.
+道後温泉|どうごおんせん|38|bathhouse|Un des plus vieux bains du Japon. Un héron blessé aurait montré la source.
+宇佐神宮|うさじんぐう|44|bow|La maison mère de tous les Hachiman du Japon. On y frappe quatre fois dans ses mains.
+高千穂峡|たかちほきょう|45|valley|Une gorge de lave, où l'on rame au pied d'une cascade.
+眼鏡橋|めがねばし|42|glasses|« Le pont à lunettes » : avec son reflet, ses deux arches font une paire de lunettes.
+大浦天主堂|おおうらてんしゅどう|42|church|En 1865, des chrétiens cachés depuis 250 ans vinrent y dire leur secret à un prêtre français.
+出島|でじま|42|boat|Une petite île en éventail : pendant 200 ans, la seule fenêtre sur l'Europe.
+吉野ヶ里遺跡|よしのがりいせき|41|ruins|Un village fortifié d'il y a 2 000 ans, avec ses tours de guet.
+三内丸山遺跡|さんないまるやまいせき|2|ruins|Un village de l'époque Jōmon : il y a 5 000 ans, on y mangeait des châtaignes.
+石舞台古墳|いしぶたいこふん|29|stone|« La scène de pierre » : une tombe sans sa terre, dont un rocher pèse 77 tonnes.
+江戸城|えどじょう|13|castle|Le plus grand château du Japon. Sa tour brûla en 1657 : on ne la rebâtit jamais.
+築地本願寺|つきじほんがんじ|13|temple|Un temple aux airs de l'Inde, avec un orgue et des animaux de pierre.
+川崎大師|かわさきだいし|14|daruma|On y achète un daruma, puis des bonbons coupés au rythme du couteau.
+成田山新勝寺|なりたさんしんしょうじ|12|flame|On y brûle des bûchettes de prière devant Fudō. Fondé en 940.
+道成寺|どうじょうじ|30|bell|Une femme trahie, changée en serpent, brûla son amoureux caché sous la cloche.
+那智大社|なちたいしゃ|30|waterfall|Un des trois sanctuaires de Kumano. Un corbeau à trois pattes montre le chemin.
+竹田城跡|たけだじょうせき|28|cloudy|« Le château dans le ciel » : à l'automne, ses murs flottent sur la brume.
+足立美術館|あだちびじゅつかん|32|garden|Un jardin parfait, que l'on regarde par la fenêtre comme un tableau.
