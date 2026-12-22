@@ -27,7 +27,16 @@ for ch in open('chars.txt').read():
     ps=[];n=0
     for g in outer:
         k=sum(len(c) for c in g); t=''.join(s(c) for c in g)
-        assert k<=200,(ch,k)
+        d=2
+        while k>195:  # too many steps for 1 path: drop the shortest ones
+            for q in g:
+                keep=[q[0]]
+                for x in q[1:]:
+                    a,b=keep[-1][-1],x[-1]
+                    if (a[0]-b[0])**2+(a[1]-b[1])**2>=d*d: keep.append(x)
+                q[:]=keep
+            k=sum(len(c) for c in g);t=''.join(s(c) for c in g);d+=1
+        if d>2: print('simplified',ch,d)
         if ps and n+k<=190: ps[-1]+=t;n+=k
         else: ps.append(t);n=k
     out[ch]=ps

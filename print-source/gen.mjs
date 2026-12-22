@@ -1,8 +1,8 @@
 // Writes 1 file a word: prints/<id>.json = {w: the word's row, g: outlines of its characters, s: shapes of its picture}, and index.json.
 import fs from 'fs';import {execSync} from 'child_process';
 const old=fs.readFileSync('../print/main.js','utf8').split('// Card colors')[0];
-const {sized,romaji,SCENES,WORDS,MORE,NEW3}=new Function(fs.readFileSync('scenes.js','utf8')+['scenes2','scenes3','scenes4','scenes5'].map(f=>fs.readFileSync(f+'.js','utf8')).join('\n')+old+fs.readFileSync('words2.js','utf8')+fs.readFileSync('words3.js','utf8')+';return {sized,romaji,SCENES,WORDS,MORE,NEW3}')();
-const all=[];const M=[...MORE];WORDS.forEach(w=>{all.push(w);for(let i=0;i<2&&M.length;i++)all.push(M.shift())});all.push(...M);/* mix the new ones in a fixed order, so that animals and food do not come in blocks */const N3=NEW3.map((w,i)=>[(i*77)%NEW3.length,w]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);all.push(...N3);for(const w of all)w.push(romaji(w[9]));
+const {sized,romaji,SCENES,WORDS,MORE,NEW3,NEW4,SHORT}=new Function(fs.readFileSync('scenes.js','utf8')+['scenes2','scenes3','scenes4','scenes5','scenes6','scenes7','scenes8'].map(f=>fs.readFileSync(f+'.js','utf8')).join('\n')+old+fs.readFileSync('words2.js','utf8')+fs.readFileSync('words3.js','utf8')+fs.readFileSync('words4.js','utf8')+';return {sized,romaji,SCENES,WORDS,MORE,NEW3,NEW4,SHORT}')();
+const all=[];const M=[...MORE];WORDS.forEach(w=>{all.push(w);for(let i=0;i<2&&M.length;i++)all.push(M.shift())});all.push(...M);/* mix the new ones in a fixed order, so that animals and food do not come in blocks */const N3=NEW3.map((w,i)=>[(i*77)%NEW3.length,w]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);all.push(...N3);const N4=NEW4.map((w,i)=>[(i*77)%NEW4.length,w]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);all.push(...N4);for(const w of all){w.push(romaji(w[9]));if(SHORT[w[1]])w[5]=SHORT[w[1]];}
 const names=all.map(w=>w[0]),ids=names.map((n,i)=>n==='sun'?'sun':String(i+1).padStart(4,'0'));if(new Set(ids).size!==ids.length)throw 'dup';
 for(const id of Object.keys(SCENES))if(!names.includes(id))console.log('no word for',id);
 fs.writeFileSync('chars.txt',[...new Set(all.flatMap(w=>[...w[1]]))].join(''));

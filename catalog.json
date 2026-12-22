@@ -292,7 +292,8 @@
       ["人情", "にんじょう", "ninjō", "nhân tình", "Human kindness", ""],
       ["人間", "にんげん", "ningen", "nhân gian", "Human being", "In Vietnamese: the human world."],
       ["人類", "じんるい", "jinrui", "nhân loại", "Humankind", ""],
-      ["人気", "にんき", "ninki", "nhân khí", "Popularity", ""]
+      ["人気", "にんき", "ninki", "nhân khí", "Popularity", ""],
+      ["人力車", "じんりきしゃ", "jinrikisha", "nhân lực xa", "Rickshaw", "A cart moved by human strength. The English word comes from it."]
     ],
     [
       ["学", "ガク / まな(ぶ)", "gaku / mana(bu)", "học", "Learning", "Learning never finishes."],
@@ -1128,6 +1129,10 @@
     [
       ["顕", "ケン", "ken", "hiển", "To appear, to make visible", "頁, a head, stands at the right."],
       ["顕微鏡", "けんびきょう", "kenbikyō", "hiển vi kính", "Microscope", "A glass that makes the tiny appear."]
+    ],
+    [
+      ["努", "つと(める) / ド", "tsuto(meru) / do", "nỗ", "To make an effort", "力 strength below, 奴 gives the sound."],
+      ["努力", "どりょく", "doryoku", "nỗ lực", "Effort", "Strength, given again and again."]
     ]
   ]
 }
