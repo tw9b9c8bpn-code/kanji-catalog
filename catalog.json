@@ -1168,6 +1168,22 @@
     [
       ["名", "メイ / な", "mei / na", "danh", "Name, fame", "Evening (夕) + mouth (口)."],
       ["名所", "めいしょ", "meisho", "danh sở", "Famous place", "A place with a name."]
+    ],
+    [
+      ["市", "シ / いち", "shi / ichi", "thị", "City; market", "A city grew around its market."],
+      ["市場", "いちば", "ichiba", "thị trường", "Market", "Where a city begins."]
+    ],
+    [
+      ["全", "ゼン / まった(く)、すべ(て)", "zen / matta(ku), sube(te)", "toàn", "All, whole", ""],
+      ["全国", "ぜんこく", "zenkoku", "toàn quốc", "The whole country", ""]
+    ],
+    [
+      ["街", "ガイ / まち", "gai / machi", "nhai", "Street, quarter", "行 (to go) around 圭, which gives the sound."],
+      ["街道", "かいどう", "kaidō", "nhai đạo", "Old highway", "Edo to Kyoto, one relay at a time."]
+    ],
+    [
+      ["県", "ケン", "ken", "huyện", "Prefecture", "In Japan a prefecture, in Vietnam a district."],
+      ["県庁", "けんちょう", "kenchō", "huyện sảnh", "Prefectural office", ""]
     ]
   ]
 }
