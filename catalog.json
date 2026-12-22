@@ -1081,6 +1081,42 @@
     [
       ["寿", "ジュ / ことぶき", "ju / kotobuki", "thọ", "Long life", "Simplified form of 壽."],
       ["寿司", "すし", "sushi", "thọ ti", "Sushi", "Kanji chosen for their sounds"]
+    ],
+    [
+      ["紅", "コウ / べに", "kō / beni", "hồng", "Crimson", "糸 thread + 工 (sound)."],
+      ["紅葉", "もみじ", "momiji", "hồng diệp", "Autumn leaves, maple", "Also read こうよう"]
+    ],
+    [
+      ["牛", "ギュウ / うし", "gyū / ushi", "ngưu", "Cow", "A picture of an ox's head."],
+      ["牛乳", "ぎゅうにゅう", "gyūnyū", "ngưu nhũ", "Milk", "cow + milk"]
+    ],
+    [
+      ["飛", "ヒ / と(ぶ)", "hi / to(bu)", "phi", "Fly", "A picture of wings."],
+      ["飛行機", "ひこうき", "hikōki", "phi hành cơ", "Airplane", "fly + go + machine"]
+    ],
+    [
+      ["団", "ダン", "dan", "đoàn", "Group, round", "Simplified form of 團."],
+      ["団子", "だんご", "dango", "đoàn tử", "Rice dumplings", "round + suffix 子"]
+    ],
+    [
+      ["椅", "イ", "i", "ỷ", "Chair", "木 wood + 奇 (sound)."],
+      ["椅子", "いす", "isu", "ỷ tử", "Chair", "子 is a suffix here"]
+    ],
+    [
+      ["帽", "ボウ", "bō", "mạo", "Hat", "巾 cloth + 冒 (sound)."],
+      ["帽子", "ぼうし", "bōshi", "mạo tử", "Hat", "子 is a suffix here"]
+    ],
+    [
+      ["眼", "ガン / まなこ", "gan / manako", "nhãn", "Eye", "目 eye + 艮 (sound)."],
+      ["眼鏡", "めがね", "megane", "nhãn kính", "Glasses", "Special reading of eye + mirror"]
+    ],
+    [
+      ["太", "タイ / ふと(い)", "tai / futo(i)", "thái", "Thick, great", "大 big + a dot."],
+      ["太鼓", "たいこ", "taiko", "thái cổ", "Japanese drum", "great + drum"]
+    ],
+    [
+      ["挿", "ソウ / さ(す)", "sō / sa(su)", "sáp", "Insert", "扌 hand + the old form 臿."],
+      ["挿絵", "さしえ", "sashie", "sáp hội", "Illustration in a book", "insert + picture"]
     ]
   ]
 }

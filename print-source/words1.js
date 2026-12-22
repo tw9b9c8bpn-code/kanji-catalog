@@ -1,0 +1,25 @@
+// Word: [scene, word, kana, romaji, Han Viet, French, English, card color, sentence, its reading, its French, kanji notes [kanji, Han Viet, meaning, how it is built]]
+const K = { 車: ["車", "xa", "véhicule", "dessin d'un char"], 灯: ["灯", "đăng", "lampe", "火 feu + 丁 (son)"] };
+const WORDS = [
+  ["sea", "海", "うみ", "umi", "hải", "la mer", "sea", "N", "海へ行きます。", "うみへ いきます。", "Je vais à la mer.", [["海", "hải", "mer", "氵 eau + 毎 (son)"]]],
+  ["train", "電車", "でんしゃ", "densha", "điện xa", "le train", "train", "R", "電車に乗ります。", "でんしゃに のります。", "Je prends le train.", [["電", "điện", "électricité", "雨 pluie + 申 éclair"], K.車]],
+  ["cherry", "桜", "さくら", "sakura", "anh", "le cerisier", "cherry tree", "G", "桜が咲きました。", "さくらが さきました。", "Les cerisiers ont fleuri.", [["桜", "anh", "cerisier", "木 arbre + 嬰 simplifié (son)"]]],
+  ["cat", "猫", "ねこ", "neko", "miêu", "le chat", "cat", "C", "猫が寝ています。", "ねこが ねています。", "Le chat dort.", [["猫", "miêu", "chat", "犭 animal + 苗 (son)"]]],
+  ["mount", "山", "やま", "yama", "sơn", "la montagne", "mountain", "N", "山に登ります。", "やまに のぼります。", "Je gravis la montagne.", [["山", "sơn", "montagne", "dessin de trois sommets"]]],
+  ["torii", "鳥居", "とりい", "torii", "điểu cư", "le torii", "shrine gate", "R", "鳥居をくぐります。", "とりいを くぐります。", "Je passe sous le torii.", [["鳥", "điểu", "oiseau", "dessin d'un oiseau"], ["居", "cư", "être là", "尸 corps + 古 (son)"]]],
+  ["tea", "お茶", "おちゃ", "ocha", "trà", "le thé", "tea", "G", "お茶を飲みます。", "おちゃを のみます。", "Je bois du thé.", [["茶", "trà", "thé", "vient de 荼, plante amère"]]],
+  ["moon", "月", "つき", "tsuki", "nguyệt", "la lune", "moon", "C", "月がきれいです。", "つきが きれいです。", "La lune est belle.", [["月", "nguyệt", "lune", "dessin d'un croissant"]]],
+  ["umbrella", "傘", "かさ", "kasa", "tản", "le parapluie", "umbrella", "N", "傘を持っています。", "かさを もっています。", "J'ai un parapluie.", [["傘", "tản", "parapluie", "dessin d'un parasol ouvert"]]],
+  ["bridge", "橋", "はし", "hashi", "kiều", "le pont", "bridge", "R", "橋を渡ります。", "はしを わたります。", "Je traverse le pont.", [["橋", "kiều", "pont", "木 bois + 喬 (son)"]]],
+  ["bamboo", "竹", "たけ", "take", "trúc", "le bambou", "bamboo", "G", "竹はまっすぐです。", "たけは まっすぐです。", "Le bambou est droit.", [["竹", "trúc", "bambou", "dessin de tiges et feuilles"]]],
+  ["lantern", "提灯", "ちょうちん", "chōchin", "đề đăng", "la lanterne", "lantern", "C", "提灯が光ります。", "ちょうちんが ひかります。", "La lanterne brille.", [["提", "đề", "porter en main", "扌 main + 是 (son)"], K.灯]],
+  ["snow", "雪", "ゆき", "yuki", "tuyết", "la neige", "snow", "N", "雪が降っています。", "ゆきが ふっています。", "Il neige.", [["雪", "tuyết", "neige", "雨 pluie + 彗 abrégé"]]],
+  ["bike", "自転車", "じてんしゃ", "jitensha", "tự chuyển xa", "le vélo", "bicycle", "R", "自転車で行きます。", "じてんしゃで いきます。", "J'y vais à vélo.", [["自", "tự", "soi-même", "dessin d'un nez"], ["転", "chuyển", "tourner", "車 roue + 專 simplifié (son)"], K.車]],
+  ["fan", "扇子", "せんす", "sensu", "phiến tử", "l'éventail", "folding fan", "G", "扇子を使います。", "せんすを つかいます。", "J'utilise un éventail.", [["扇", "phiến", "éventail", "戸 porte + 羽 ailes"], ["子", "tử", "enfant, suffixe", "dessin d'un enfant"]]],
+  ["fire", "花火", "はなび", "hanabi", "hoa hỏa", "le feu d'artifice", "fireworks", "C", "花火を見ます。", "はなびを みます。", "Je regarde le feu d'artifice.", [["花", "hoa", "fleur", "艹 plante + 化 (son)"], ["火", "hỏa", "feu", "dessin de flammes"]]],
+  ["boat", "船", "ふね", "fune", "thuyền", "le bateau", "boat", "N", "船が見えます。", "ふねが みえます。", "On voit un bateau.", [["船", "thuyền", "bateau", "舟 barque + 㕣 (son)"]]],
+  ["castle", "城", "しろ", "shiro", "thành", "le château", "castle", "R", "城を見に行きます。", "しろを みに いきます。", "Je vais voir le château.", [["城", "thành", "château", "土 terre + 成 (son)"]]],
+  ["fish", "魚", "さかな", "sakana", "ngư", "le poisson", "fish", "G", "魚が泳いでいます。", "さかなが およいでいます。", "Le poisson nage.", [["魚", "ngư", "poisson", "dessin d'un poisson"]]],
+  ["sushi", "寿司", "すし", "sushi", "thọ ti", "les sushis", "sushi", "C", "寿司を食べます。", "すしを たべます。", "Je mange des sushis.", [["寿", "thọ", "longue vie", "choisi pour le son su"], ["司", "ti", "diriger", "choisi pour le son shi"]]],
+  ["light", "灯台", "とうだい", "tōdai", "đăng đài", "le phare", "lighthouse", "R", "灯台に登ります。", "とうだいに のぼります。", "Je monte au phare.", [K.灯, ["台", "đài", "plateforme", "forme simplifiée de 臺"]]],
+];
