@@ -1,0 +1,11 @@
+// The finish of each print: a pattern behind the thing, banks of mist in place of the small clouds.
+const TONE = { C: "c", N: "n", D: "d", R: "r", B: "b", L: "l", G: "g", Y: "y", P: "p", S: "s", W: "c" };
+const SEAS = "fish whale crab goldfish shrimp shell koi swan duck octopus squid jelly starfish dolphin shark salmon eel puffer bream seal fisher fishing kappa coral swim boat ninja".split(" ");
+const FLORA = "peach flower grape strawberry persimmon rose sunflower mum lily bouquet lotus hydrangea camellia peony kimono yukata geisha princess doll comb bride".split(" ");
+const PLAIN = { sea: 3, mount: 3, train: 4, cat: 6, cherry: 2, bridge: 7, boat: 3, torii: 3, lantern: 2, fish: 1, tea: 2, light: 6, fan: 5, sushi: 1, bike: 3, castle: 3, sun: 3, dog: 3, bird: 2, fox: 6, rabbit: 6, bear: 4, pig: 3, butterfly: 2, whale: 1, crab: 1, peach: 2, egg: 5, rice: 3, dango: 5, milk: 4, sake: 1, tree: 3, forest: 3, river: 7, island: 3, flower: 2, rainbow: 6, cloudy: 7, volcano: 3, maple: 2, key: 5, clock: 3, chair: 4, window: 4, house: 3, glasses: 2, letter: 7, drum: 3, bell: 1, chime: 1, car: 3, plane: 7, tower: 3, lake: 3, desert: 3, hope: 1, blaze: 3, past: 7, earth: 6, grove: 3, road: 3, runway: 3, cedar: 3, meadow: 3, ferriswheel: 3 };
+const hash = s => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+const mist = (c, v) => { const [a, b] = [[[18, 56], [54, 20], [24, 24]][v % 3]].flat(), m = v % 2 ? 1 : 0; return [cap(c, -10, a, m ? 48 : 58, 5.200), cap(c, -10, a + 5, m ? 60 : 44, 5.200), cap(c, -10, a + 10, m ? 38 : 52, 5.200), cap(c, m ? 156 : 148, b, 60, 5.200), cap(c, m ? 146 : 162, b + 5, 64, 5.200), cap(c, m ? 164 : 152, b + 10, 60, 5.200)]; };
+const isSc = s => { const i = s.findIndex(x => x[1] === cloud(4, 24, 42)[0][1]); return i > 0 && i < 3 && s[i + 3] && s[i + 3][1] === cloud(154, 30, 42)[0][1] ? i : 0; };
+const art = name => { const s = sized(name), i = isSc(SCENES[name]()), h = hash(name); if (!i) { const k = PLAIN[name]; return { s, b: k && TONE[s[0][0]] ? [k, TONE[s[0][0]]] : null }; }
+  const bg = s[0][0], k = SEAS.includes(name) ? 1 : FLORA.includes(name) ? 2 : [3, 1, 2, 3, 4, 5, 6, 7, 2, 3][h % 10];
+  s.splice(i, 6, ...mist(s[i][0], h >>> 4)); return { s, b: [k, TONE[bg]] }; };

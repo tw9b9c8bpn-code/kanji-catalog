@@ -1,5 +1,5 @@
 // Pictures: each a wide print, 200 x 100 units. The middle square (50 to 150) holds the thing, so it also crops to a square.
-const INKS = { C: "#F7EACD", N: "#1F3448", D: "#14222F", R: "#C94F2F", B: "#4D7E99", L: "#A3C1C4", G: "#4B7058", Y: "#E3A63F", P: "#EBAA9C", S: "#DDC294", W: "#FFFAEE" };
+const INKS = { C: "#F7EACD", N: "#1F3448", D: "#14222F", R: "#C94F2F", B: "#4D7E99", L: "#A3C1C4", G: "#4B7058", Y: "#E3A63F", P: "#EBAA9C", S: "#DDC294", W: "#FFFAEE", c: "#EFDDB4", n: "#284460", d: "#1B2E3E", r: "#D45E3D", b: "#5887A3", l: "#B1CCCF", g: "#557C63", y: "#EAB557", p: "#F0B9AD", s: "#E4CDA2" };
 const n1 = v => Math.round(v * 10) / 10;
 const pt = (...a) => a.map(n1).join(" ");
 const box = (c, x, y, w, h) => [c, `M${pt(x, y)}L${pt(x + w, y)}L${pt(x + w, y + h)}L${pt(x, y + h)}Z`];

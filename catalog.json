@@ -19,7 +19,8 @@
       ["無口", "むくち", "mukuchi", "vô khẩu", "Quiet by nature", "Few words, well chosen."],
       ["無数", "むすう", "musū", "vô số", "Countless", "Too many to count, like stars."],
       ["無料", "むりょう", "muryō", "vô liệu", "Free of charge", ""],
-      ["無我夢中", "むがむちゅう", "muga muchū", "vô ngã mộng trung", "Utterly absorbed", "Lost in it, in the best way."]
+      ["無我夢中", "むがむちゅう", "muga muchū", "vô ngã mộng trung", "Utterly absorbed", "Lost in it, in the best way."],
+      ["無作為", "むさくい", "musakui", "vô tác vi", "Random, unplanned", "Without a deliberate hand: true chance."]
     ],
     [
       ["心", "シン / こころ", "shin / kokoro", "tâm", "Heart, mind", "Where thought and feeling meet."],
@@ -1133,6 +1134,12 @@
     [
       ["努", "つと(める) / ド", "tsuto(meru) / do", "nỗ", "To make an effort", "力 strength below, 奴 gives the sound."],
       ["努力", "どりょく", "doryoku", "nỗ lực", "Effort", "Strength, given again and again."]
+    ],
+    [
+      ["作", "サク・サ / つく(る)", "saku, sa / tsuku(ru)", "tác", "Make, create", "A person (亻) at work; 乍 gives the sound."],
+      ["作品", "さくひん", "sakuhin", "tác phẩm", "A work of art", "What stays once the making is done."],
+      ["作家", "さっか", "sakka", "tác gia", "Author, writer", "One whose house is making."],
+      ["作為", "さくい", "sakui", "tác vi", "Contrivance, deliberate act", "The visible hand in the work."]
     ]
   ]
 }

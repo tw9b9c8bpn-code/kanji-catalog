@@ -573,7 +573,7 @@ tanuki|狸|たぬき|le tanuki|raccoon dog|狸は人を騙します。|たぬき
 squirrel|栗鼠|りす|l'écureuil|squirrel|栗鼠が木に登ります。|りすが きに のぼります。|L'écureuil grimpe à l'arbre.
 boar|猪|いのしし|le sanglier|wild boar|猪が走ります。|いのししが はしります。|Le sanglier court.
 goat|山羊|やぎ|la chèvre|goat|山羊は草を食べます。|やぎは くさを たべます。|La chèvre mange de l'herbe.
-panda|熊猫|ぱんだ|le panda|panda|熊猫は竹を食べます。|ぱんだは たけを たべます。|Le panda mange du bambou.
+panda|熊猫|パンダ|le panda|panda|熊猫は竹を食べます。|パンダは たけを たべます。|Le panda mange du bambou.
 bat|蝙蝠|こうもり|la chauve-souris|bat|蝙蝠は夜に飛びます。|こうもりは よるに とびます。|La chauve-souris vole la nuit.
 hawk|鷹|たか|le faucon, l'autour|hawk|鷹の目は鋭いです。|たかの めは するどいです。|Le faucon a l'œil perçant.
 swallow|燕|つばめ|l'hirondelle|swallow|春に燕が来ます。|はるに つばめが きます。|Au printemps, l'hirondelle arrive.
@@ -642,7 +642,7 @@ corn|玉蜀黍|とうもろこし|le maïs|corn|玉蜀黍は黄色です。|と�
 edamame|枝豆|えだまめ|les fèves de soja|green soybeans|枝豆をください。|えだまめを ください。|Des edamame, s'il vous plaît.
 peanut|落花生|らっかせい|la cacahuète|peanut|落花生を割ります。|らっかせいを わります。|Je casse des cacahuètes.
 walnut|胡桃|くるみ|la noix|walnut|胡桃は脳に似ています。|くるみは のうに にています。|La noix ressemble à un cerveau.
-lemon|檸檬|れもん|le citron|lemon|檸檬は酸っぱいです。|れもんは すっぱいです。|Le citron est acide.
+lemon|檸檬|レモン|le citron|lemon|檸檬は酸っぱいです。|レモンは すっぱいです。|Le citron est acide.
 applefruit|林檎|りんご|la pomme|apple|林檎は赤いです。|りんごは あかいです。|La pomme est rouge.
 cherryfruit|桜桃|さくらんぼ|la cerise|cherry|桜桃は甘いです。|さくらんぼは あまいです。|La cerise est sucrée.
 pomegranate|石榴|ざくろ|la grenade (fruit)|pomegranate|石榴を割ります。|ざくろを わります。|J'ouvre une grenade.
@@ -683,7 +683,7 @@ saturn|土星|どせい|Saturne|Saturn|土星の輪を見ました。|どせい�
 spacey|宇宙|うちゅう|l'espace, l'univers|space|宇宙へ行きたいです。|うちゅうへ いきたいです。|Je veux aller dans l'espace.
 constellation|星座|せいざ|la constellation|constellation|冬の星座は綺麗です。|ふゆの せいざは きれいです。|Les constellations d'hiver sont belles.
 coral|珊瑚|さんご|le corail|coral|海に珊瑚があります。|うみに さんごが あります。|Il y a du corail dans la mer.
-cactus|仙人掌|さぼてん|le cactus|cactus|仙人掌に花が咲きました。|さぼてんに はなが さきました。|Le cactus a fleuri.
+cactus|仙人掌|サボテン|le cactus|cactus|仙人掌に花が咲きました。|サボテンに はなが さきました。|Le cactus a fleuri.
 market|市場|いちば|le marché|market|市場で魚を買います。|いちばで さかなを かいます。|J'achète du poisson au marché.
 cinema|映画館|えいがかん|le cinéma|movie theater|映画館へ行きます。|えいがかんへ いきます。|Je vais au cinéma.
 museum|美術館|びじゅつかん|le musée d'art|art museum|美術館で絵を見ます。|びじゅつかんで えを みます。|Je regarde des tableaux au musée.
@@ -768,4 +768,4 @@ const NEW4 = ROWS4.map((r, i) => { const [id, w, k, fr, en, s, sr, sf] = r, ks =
   return [id, w, k, RO4[id] || long(one(k)), HV4[id] || ks.map(c => KJ[c]?.[0].split(",")[0]).join(" "), fr, en, "NRGC"[i % 4], s, sr, sf, ks.map(c => [c, ...(KJ[c] || [])])]; });
 
 // Shorter French, so that it stands whole in the small widget
-const SHORT = { 梅: "la prune japonaise", 兜: "le casque samouraï", 包丁: "le couteau", 将棋: "les échecs (shōgi)", 宝石: "le bijou, le joyau", 消防車: "le camion pompier", 招き猫: "le chat du bonheur", 遊園地: "le parc à manèges", 外: "dehors", 屋台: "l'échoppe de rue", 林: "le bosquet", 絵馬: "la plaquette à vœu", 三日月: "le croissant", 橇: "la luge", 丼: "le bol garni", 吹雪: "le blizzard", 銅像: "la statue", 急須: "la petite théière", 筍: "le bambou tendre", 熱い: "brûlant", 冷たい: "froid (à toucher)", 煙突: "la cheminée", 宇宙船: "le vaisseau", 車椅子: "la chaise roulante", 拍手: "l'applaudissement", 鷹: "le faucon", 障子: "la cloison", 部屋: "la chambre", 四つ葉: "le trèfle", 踏切: "le passage (train)", 宝箱: "le coffre", 餃子: "les raviolis", 絵の具: "la peinture", 長靴: "les bottes", 宇宙: "l'univers", 中: "dedans", 釣り: "la pêche (sport)", 下駄: "les socques", 門松: "le décor de pin", 丘: "la colline" };
+const SHORT = { 橇: "la luge", 熱い: "brûlant", 外: "dehors, l'extérieur", 中: "dedans, l'intérieur" };
