@@ -87,7 +87,8 @@
       ["自覚", "じかく", "jikaku", "tự giác", "Self-awareness", "Know where you stand."],
       ["自愛", "じあい", "jiai", "tự ái", "Taking care of oneself", "In Vietnamese: wounded pride."],
       ["自業自得", "じごうじとく", "jigō jitoku", "tự nghiệp tự đắc", "You reap what you sow", "Your deeds come home to you."],
-      ["自問自答", "じもんじとう", "jimon jitō", "tự vấn tự đáp", "Asking yourself", "The best questions are your own."]
+      ["自問自答", "じもんじとう", "jimon jitō", "tự vấn tự đáp", "Asking yourself", "The best questions are your own."],
+      ["自転車", "じてんしゃ", "jitensha", "tự chuyển xa", "Bicycle", "self + turn + vehicle"]
     ],
     [
       ["静", "セイ・ジョウ / しず(か)", "sei, jō / shizu(ka)", "tĩnh", "Quiet, still", "Stillness is not empty."],
@@ -1052,6 +1053,34 @@
     [
       ["豆", "トウ / ズ / まめ", "tō / zu / mame", "đậu", "Bean", "A picture of a footed dish, borrowed for 'bean'."],
       ["豆腐", "とうふ", "tōfu", "đậu hủ", "Tofu", "豆 bean + 腐 (curdled)"]
+    ],
+    [
+      ["版", "ハン", "han", "bản", "Printing block, edition", "片 (slab of wood) + 反 (sound)."],
+      ["版画", "はんが", "hanga", "bản họa", "Woodblock print", "版 printing block + 画 picture"]
+    ],
+    [
+      ["電", "デン", "den", "điện", "Electricity", "雨 rain + 申 lightning."],
+      ["電車", "でんしゃ", "densha", "điện xa", "Train", "電車に乗ります: I take the train"]
+    ],
+    [
+      ["鳥", "チョウ / とり", "chō / tori", "điểu", "Bird", "A picture of a bird."],
+      ["鳥居", "とりい", "torii", "điểu cư", "Shrine gate", "鳥 bird + 居 to be there"]
+    ],
+    [
+      ["提", "テイ / さ(げる)", "tei / sa(geru)", "đề", "Carry in the hand", "扌 hand + 是 (sound)."],
+      ["提灯", "ちょうちん", "chōchin", "đề đăng", "Paper lantern", "A lamp carried in the hand"]
+    ],
+    [
+      ["灯", "トウ", "tō", "đăng", "Lamp, light", "火 fire + 丁 (sound)."],
+      ["灯台", "とうだい", "tōdai", "đăng đài", "Lighthouse", "灯 lamp + 台 platform"]
+    ],
+    [
+      ["扇", "セン / おうぎ", "sen / ōgi", "phiến", "Folding fan", "戸 door + 羽 wings."],
+      ["扇子", "せんす", "sensu", "phiến tử", "Folding fan", "子 is a suffix here"]
+    ],
+    [
+      ["寿", "ジュ / ことぶき", "ju / kotobuki", "thọ", "Long life", "Simplified form of 壽."],
+      ["寿司", "すし", "sushi", "thọ ti", "Sushi", "Kanji chosen for their sounds"]
     ]
   ]
 }
