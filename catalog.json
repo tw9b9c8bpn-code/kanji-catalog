@@ -1117,6 +1117,17 @@
     [
       ["挿", "ソウ / さ(す)", "sō / sa(su)", "sáp", "Insert", "扌 hand + the old form 臿."],
       ["挿絵", "さしえ", "sashie", "sáp hội", "Illustration in a book", "insert + picture"]
+    ],
+    [
+      ["鏡", "かがみ / キョウ", "kagami / kyō", "kính", "Mirror", "Metal 金 and the sound 竟: old mirrors were polished bronze."]
+    ],
+    [
+      ["望", "のぞ(む) / ボウ・モウ", "nozo(mu) / bō, mō", "vọng", "To gaze far, to hope", "Looking far and hoping share one kanji."],
+      ["望遠鏡", "ぼうえんきょう", "bōenkyō", "vọng viễn kính", "Telescope", "A glass for gazing far."]
+    ],
+    [
+      ["顕", "ケン", "ken", "hiển", "To appear, to make visible", "頁, a head, stands at the right."],
+      ["顕微鏡", "けんびきょう", "kenbikyō", "hiển vi kính", "Microscope", "A glass that makes the tiny appear."]
     ]
   ]
 }
