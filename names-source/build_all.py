@@ -3,6 +3,7 @@ sys.path.insert(0,'.')
 from load import load
 from align import align,kat,GROUPS
 from corpus import build,PREF
+from lines import DROP
 D=load()
 exec(open('/home/claude/places/gen.py').read().split('def rom(')[0].split("PC={}")[0].replace("os.chdir('/home/claude/places')",""))
 src=open('/home/claude/places/gen.py').read();exec("import re\nT={}\n"+src[src.index("for r,ks in"):src.index("HY={")])
@@ -205,19 +206,15 @@ if __name__=='__main__':
             have.add(('s',n,x['pref']))
             S=st.pop(('s',n,x['pref']),None);P=PREF[x['pref']]
             tier=0 if S else 1 if x['pref'] in(13,27,26) or any(b in x['adr'] for b in BIGC) else 2
-            L=sorted(x['nb'],key=lambda q:(not(q[3] and q[4]),-lines[q[0]]['station_size']))[0]
-            ln=linename(L[1]);f2=lambda s:(lambda a:f"{a[0]} ({romaji(*a)})")(clean(s['original_name'],s['name_kana']))
-            nl=len({q[0] for q in x['nb']});y=min([q[5][:4] for q in x['nb'] if q[5]] or [''])
-            base=[]
-            if L[3] and L[4]:
-                e=f"Sur la {ln}, entre {f2(L[3])} et {f2(L[4])}."
-                e3=f"Sur la {ln}, entre {clean(L[3]['original_name'],'')[0]} et {clean(L[4]['original_name'],'')[0]}."
-            else:
-                q=L[3] or L[4];e=f"Terminus de la {ln}, après {f2(q)}." if q else f"Sur la {ln}.";e3=f"Terminus de la {ln}."
-            opts=[]
-            if nl>1: opts.append(f"{nl} lignes. {e}")
-            if y and nl==1: opts.append(f"{e} Ouverte en {y}.")
-            opts+=[e,e3,f"Sur la {ln}."]
+            nl=len({q[0] for q in x['nb'] if q[0] not in DROP});y=min([q[5][:4] for q in x['nb'] if q[5]] or [''])
+            z=mun.get((f"{x['pref']:02d}",x['city'])) or next((v for (p,m),v in mun.items() if int(p)==x['pref'] and x['city'] and (m.endswith('郡'+x['city']) )),None)
+            ci=''
+            if z and x['city'][-1] in '市区町村' and len(x['city'])>1:
+                g=re.match(r'(.+市)(.+区)$',x['city']);nn=(g[2] if g else re.sub('^.+郡','',x['city']))[:-1];kk=re.sub(r'^.*?し(?=.{2,}く$)','',z[0]) if g else re.sub('^.+?ぐん','',z[0]) if '郡' in x['city'] or 'ぐん' in z[0] else z[0]
+                kk=re.sub('(ちょう|まち|むら|そん|し|く)$','',kk);ci=f"À {nn} ({romaji(nn,kk)})" if nn!=n else ''
+            g=f"{nl} lignes" if nl>1 else ''
+            opts=[f"{ci} : {g}, gare ouverte en {y}." if ci and g and y else f"{ci} : gare ouverte en {y}." if ci and y else f"{ci} : {g} s'y croisent." if ci and g else f"{ci}." if ci else '', f"{g.capitalize()}, gare ouverte en {y}." if g and y else f"Gare ouverte en {y}." if y else f"{g} s'y croisent." if g else '',f"Une gare de {P}."]
+            opts=[o for o in opts if o]
             kn=''
             if not S: ps0,_=pieces(n,k);kn=keynote(n,ps0,x['pref'])
             add(n,k,'s',['駅','gare'],P,S[1] if S else fit(kn,opts),S[0] if S else None,tier)
