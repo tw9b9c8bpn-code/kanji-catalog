@@ -522,7 +522,8 @@
       ["新年", "しんねん", "shinnen", "tân niên", "New Year", ""],
       ["新人", "しんじん", "shinjin", "tân nhân", "Newcomer", ""],
       ["新米", "しんまい", "shinmai", "tân mễ", "New rice; a beginner", ""],
-      ["新聞", "しんぶん", "shinbun", "tân văn", "Newspaper", ""]
+      ["新聞", "しんぶん", "shinbun", "tân văn", "Newspaper", ""],
+      ["新橋", "しんばし", "shinbashi", "tân kiều", "Shinbashi, new bridge", "はし softens to ばし inside a name."]
     ],
     [
       ["春", "シュン / はる", "shun / haru", "xuân", "Spring", "Everything starts again."],
@@ -1140,6 +1141,20 @@
       ["作品", "さくひん", "sakuhin", "tác phẩm", "A work of art", "What stays once the making is done."],
       ["作家", "さっか", "sakka", "tác gia", "Author, writer", "One whose house is making."],
       ["作為", "さくい", "sakui", "tác vi", "Contrivance, deliberate act", "The visible hand in the work."]
+    ],
+    [
+      ["町", "チョウ / まち", "chō / machi", "đinh", "Town, quarter", "Rice field (田) with 丁 for the sound."]
+    ],
+    [
+      ["長", "チョウ / なが(い)", "chō / naga(i)", "trường, trưởng", "Long; head, chief", "Long in space, long in time."],
+      ["長野", "ながの", "nagano", "trường dã", "Nagano", "Written as a long field."]
+    ],
+    [
+      ["地", "チ・ジ", "chi, ji", "địa", "Ground, land", "Earth (土) with 也 beside it."],
+      ["地名", "ちめい", "chimei", "địa danh", "Place name", "Every sign is a small lesson."]
+    ],
+    [
+      ["橋", "キョウ / はし", "kyō / hashi", "kiều", "Bridge", "Wood (木) with 喬 for the sound."]
     ]
   ]
 }
