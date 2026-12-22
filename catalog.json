@@ -1159,6 +1159,13 @@
     [
       ["発", "ハツ・ホツ", "hatsu, hotsu", "phát", "Send out, depart, emit", "On station boards it marks a departure."],
       ["発音", "はつおん", "hatsuon", "phát âm", "Pronunciation", "Sending the sound out."]
+    ],
+    [
+      ["駅", "エキ", "eki", "dịch", "Station", "Horse (馬) + 尺: a relay where horses were changed."]
+    ],
+    [
+      ["名", "メイ / な", "mei / na", "danh", "Name, fame", "Evening (夕) + mouth (口)."],
+      ["名所", "めいしょ", "meisho", "danh sở", "Famous place", "A place with a name."]
     ]
   ]
 }

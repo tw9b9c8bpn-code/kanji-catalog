@@ -1,0 +1,92 @@
+富/ふ 士/じ 山/さん|n|Shizuoka|mount|o|3 776 m. On monte la nuit pour voir naître le soleil au sommet : c'est le goraikō.
+浅/あさ 間/ま 山/やま|n|Nagano|volcano|o|Volcan actif. En 1783, sa cendre tomba jusque sur Edo.
+阿/あ 蘇/そ 山/さん|n|Kumamoto|highland|a|Un cratère si vaste que des villages, des rizières et des trains tiennent dedans.
+桜/さくら 島/じま|n|Kagoshima|volcano|o|C'était une île. En 1914, la lave l'a attachée à la terre.
+高/たか 尾/お 山/さん|n|Tokyo|tengu||À une heure de Shinjuku. Un tengu au long nez protège la montagne.
+白/はく 山/さん|n|Ishikawa|frost||« Montagne blanche ». Une des trois montagnes sacrées, avec le Fuji et le Tateyama.
+立/たて 山/やま|n|Toyama|blizzard||Au printemps, la route passe entre deux murs de neige, parfois hauts de 15 m.
+比/ひ 叡/えい 山/ざん|n|Kyoto|monk|a|Des moines y marchent mille jours, sur sept ans. Très peu vont au bout.
+六/ろっ 甲/こう 山/さん|n|Hyōgo|night|a|De là-haut, la nuit, Kobe brille : « la vue à dix millions de dollars ».
+恐/おそれ 山/ざん|n|Aomori|crow|o|« Mont de la peur » : soufre et silence. Des femmes, les itako, y parlent avec les morts.
+筑/つく 波/ば 山/さん|n|Ibaraki|frog|a|Deux sommets, l'homme et la femme. Des bonimenteurs y vendent l'huile de crapaud.
+大/だい 雪/せつ 山/ざん|n|Hokkaidō|maple||« Grande neige ». L'automne du Japon commence ici, dès septembre.
+隅/すみ 田/だ 川/がわ|n|Tokyo|fire|o|Son feu d'artifice remonterait à 1733. On crie encore « Tamaya ! », nom d'un artificier.
+多/た 摩/ま 川/がわ|n|Tokyo|well|a|Dès 1653, un canal de 43 km portait son eau jusqu'à Edo.
+信濃/しなの 川/がわ|n|Niigata|valley||Le plus long fleuve du Japon, 367 km. En amont, à Nagano, il s'appelle Chikuma.
+利/と 根/ね 川/がわ|n|Kantō|flood|a|Le shogunat détourna ce fleuve vers l'est, loin d'Edo. Un chantier de plusieurs générations.
+鴨/かも 川/がわ|n|Kyoto|duck|o|« Rivière des canards ». Les couples s'y assoient, toujours à égale distance.
+淀/よど 川/がわ|n|Osaka|sailboat||淀 : l'eau qui s'attarde. Elle descend du lac Biwa jusqu'à la mer.
+四万十/しまんと 川/がわ|n|Kōchi|crossover|o|Ses ponts bas n'ont pas de garde-corps : à chaque crue, ils plongent sous l'eau.
+長/なが 良/ら 川/がわ|n|Gifu|fishing|o|La nuit, à la lumière du feu, des cormorans pêchent pour leur maître, depuis 1 300 ans.
+琵琶/びわ 湖/こ|n|Shiga|biwalute||Le plus grand lac du Japon aurait la forme d'un biwa, le luth japonais.
+芦/あし ノ/の 湖/こ|n|Kanagawa|dragon||« Lac des roseaux ». Un dragon à neuf têtes y dormirait, calmé par un moine.
+河/かわ 口/ぐち 湖/こ|n|Yamanashi|lake||« Lac de l'embouchure ». Le Fuji s'y voit deux fois : à l'endroit et à l'envers.
+洞/とう 爺/や 湖/こ|n|Hokkaidō|island|a|Un lac rond au fond d'un cratère, avec des îles au milieu. Il ne gèle jamais.
+摩/ま 周/しゅう 湖/こ|n|Hokkaidō|foggy|a|Presque toujours dans la brume. Qui le voit clair se mariera tard, dit-on !
+本/ほん 州/しゅう|n|Japon|train||« La province principale ». 州 dessine des bancs de sable au milieu d'une rivière.
+四/し 国/こく|n|Japon|n4||« Quatre pays », ses anciennes provinces. 88 temples en font le tour, à pied.
+九/きゅう 州/しゅう|n|Japon|n9||« Neuf provinces »… mais sept préfectures aujourd'hui.
+佐/さ 渡/ど|n|Niigata|drum|a|Île de l'or et des exilés. Les tambours de Kodō y vivent et s'y entraînent.
+淡/あわ 路/じ 島/しま|n|Hyōgo|onion||« L'île sur le chemin d'Awa ». La première île née des dieux, selon le Kojiki.
+屋/や 久/く 島/しま|n|Kagoshima|rain|a|Il y pleut « trente-cinq jours par mois ». Ses cèdres ont plus de mille ans.
+宮/みや 島/じま|n|Hiroshima|torii||« Île du sanctuaire ». L'île entière était sacrée : on évitait même d'y naître.
+小豆/しょうど 島/しま|n|Kagawa|adzuki|o|Ça s'écrit « haricot rouge », mais on y fait de l'huile d'olive et de la sauce soja.
+直/なお 島/しま|n|Kagawa|pumpkin||Île d'art : la citrouille à pois de Yayoi Kusama attend au bout du quai.
+対馬/つしま|n|Nagasaki|cat|a|À 50 km de la Corée. Un petit chat sauvage n'existe au Japon que sur cette île.
+江/え の/の 島/しま|n|Kanagawa|flute||« L'île de la baie ». Benten, déesse de la musique, y aurait dompté un dragon.
+瀬/せ 戸/と 内/ない 海/かい|n|Japon|island||« La mer à l'intérieur des détroits » : environ 700 îles sur une eau calme.
+松/まつ 島/しま|n|Miyagi|pinetree||Plus de 200 îles couvertes de pins. Une des trois plus belles vues du Japon.
+天/あまの 橋/はし 立/だて|n|Kyoto|bridge||« Le pont du ciel ». On le regarde la tête en bas, entre ses jambes : il monte au ciel.
+白/しら 川/かわ 郷/ごう|n|Gifu|snow||Toits en « mains jointes » contre la neige. Tout le village aidait à les refaire.
+上/かみ 高/こう 地/ち|n|Nagano|river|o|Autrefois écrit 神垣内 : la demeure des dieux. Les voitures privées y sont interdites.
+尾/お 瀬/ぜ|n|Gunma|lily|o|Un marais qu'on traverse sur des planches, entre les fleurs blanches.
+九十九里/くじゅうくり 浜/はま|n|Chiba|shore|o|« Plage de 99 ri ». Le ri est l'ancienne lieue ; la plage fait environ 60 km.
+那/な 智/ち の/の 滝/たき|n|Wakayama|waterfall|a|133 m de chute. Ici, le dieu du sanctuaire, c'est la cascade elle-même.
+津/つ 軽/がる|n|Aomori|shamisen|a|Pays de neige et d'un shamisen joué très fort, en improvisant.
+浅/せん 草/そう 寺/じ|t|Tokyo|temple||Les mêmes kanji qu'Asakusa, lus à la chinoise. Le plus vieux temple de Tokyo.
+雷/かみなり 門/もん|t|Tokyo|thunder||« Porte du tonnerre ». Le dieu du vent garde un côté, le dieu du tonnerre l'autre.
+仲/なか 見/み 世/せ|t|Tokyo|senbei||見世, « montrer au monde », est l'ancêtre du mot 店, la boutique.
+明/めい 治/じ 神/じん 宮/ぐう|t|Tokyo|forest||Sa forêt semble sauvage, mais elle a été plantée : 100 000 arbres offerts par tout le pays.
+皇/こう 居/きょ|t|Tokyo|crown||« Demeure de l'empereur », à la place du château d'Edo.
+国/こく 技/ぎ 館/かん|t|Tokyo|sumo||« Maison de l'art national ». Trois des six grands tournois de sumo ont lieu ici.
+神/かん 田/だ 明/みょう 神/じん|t|Tokyo|charm||Akihabara est à côté : on y vend des amulettes pour protéger son ordinateur !
+泉/せん 岳/がく 寺/じ|t|Tokyo|incense||Ici reposent les 47 rōnin, restés fidèles à leur maître. L'encens y brûle toujours.
+日/ひ 枝/え 神/じん 社/じゃ|t|Tokyo|monkey|o|Pas de chiens de pierre ici : un couple de singes garde le dieu.
+東/とう 照/しょう 宮/ぐう|t|Tochigi|cat||« Lumière de l'Est » : le shogun Ieyasu devenu dieu. Un petit chat y dort depuis 400 ans.
+善/ぜん 光/こう 寺/じ|t|Nagano|key||Dans le noir total, on cherche une clé sous l'autel. Qui la touche ira au paradis.
+永/えい 平/へい 寺/じ|t|Fukui|broom||« Paix éternelle ». Fondé par Dōgen en 1244. Balayer et cuisiner, c'est aussi du zen.
+中/ちゅう 尊/そん 寺/じ|t|Iwate|shower||Une salle couverte d'or depuis 1124. Bashō écrivit que même la pluie l'avait épargnée.
+金/きん 閣/かく 寺/じ|t|Kyoto|temple||« Le pavillon d'or ». Brûlé par un jeune moine en 1950, rebâti en 1955.
+銀/ぎん 閣/かく 寺/じ|t|Kyoto|fullmoon||« Le pavillon d'argent »… sans argent ! Sa beauté est simple, passée : le wabi-sabi.
+清/きよ 水/みず 寺/でら|t|Kyoto|waterfall||« Eau pure ». On boit à l'un de ses trois filets d'eau : études, amour ou longue vie.
+伏/ふし 見/み 稲荷/いなり 大社/たいしゃ|t|Kyoto|fox||Environ dix mille torii offerts par des marchands. Le renard est le messager du dieu du riz.
+龍/りょう 安/あん 寺/じ|t|Kyoto|stone||Quinze pierres. D'où qu'on s'assoie, il en manque toujours au moins une.
+八/や 坂/さか 神/じん 社/じゃ|t|Kyoto|lantern||Les gens de Kyoto disent simplement Gion-san. C'est le cœur de la fête de Gion.
+平/へい 安/あん 神/じん 宮/ぐう|t|Kyoto|peace||« Paix et calme » : Heian-kyō, le premier nom de Kyoto. Bâti pour ses 1 100 ans.
+東/とう 寺/じ|t|Kyoto|tower||« Temple de l'Est ». Avec 55 m, sa pagode est la plus haute du Japon.
+三十三/さんじゅうさん 間/げん 堂/どう|t|Kyoto|thousand||1 001 statues de Kannon. On dit que l'une d'elles ressemble à quelqu'un qu'on aime.
+知/ち 恩/おん 院/いん|t|Kyoto|corridor||Son parquet chante comme un oiseau sous les pas : personne n'entre en secret.
+二/に 条/じょう 城/じょう|t|Kyoto|castle||En 1867, le dernier shogun y rendit le pouvoir. Ici finit le temps des samouraïs.
+南/なん 禅/ぜん 寺/じ|t|Kyoto|bricks||Surprise : un aqueduc de briques rouges traverse ce temple zen depuis l'ère Meiji.
+嵐/あらし 山/やま|n|Kyoto|bamboogrove||« Montagne de la tempête ». Les nobles y venaient en barque, pour la lune et les érables.
+錦/にしき 市/いち 場/ば|t|Kyoto|fishmonger||« Marché du brocart » : la cuisine de Kyoto, depuis plus de 400 ans.
+東/とう 大/だい 寺/じ|t|Nara|buddha||« Grand temple de l'Est ». Un Bouddha de 15 m dans une immense maison de bois.
+法/ほう 隆/りゅう 寺/じ|t|Nara|prince||Les plus vieux bâtiments en bois du monde. Fondé par le prince Shōtoku vers 607.
+薬/やく 師/し 寺/じ|t|Nara|medicine||Le temple du Bouddha médecin. Un empereur le promit pour guérir sa femme.
+春日/かすが 大社/たいしゃ|t|Nara|deer||Le dieu arriva sur un cerf blanc. Voilà pourquoi les cerfs de Nara sont sacrés.
+伊/い 勢/せ 神/じん 宮/ぐう|t|Mie|shrine|a|Maison de la déesse du soleil, rebâtie à neuf tous les vingt ans, depuis 1 300 ans.
+出雲/いずも 大社/たいしゃ|t|Shimane|clap|o|Ici, on frappe quatre fois dans ses mains, pas deux. Le dieu des liens et de l'amour.
+厳/いつく 島/しま 神/じん 社/じゃ|t|Hiroshima|torii||À marée haute, il flotte. À marée basse, on marche jusqu'au grand torii.
+住/すみ 吉/よし 大社/たいしゃ|t|Osaka|bridge||Son pont est rond comme un tambour : le passer, c'est déjà se purifier.
+大/おお 阪/さか 城/じょう|t|Osaka|castle||Commencé en 1583 par Hideyoshi, fils de paysan devenu maître du Japon.
+通/つう 天/てん 閣/かく|t|Osaka|ferriswheel||« La tour qui mène au ciel ». On y frotte les pieds de Billiken, pour la chance.
+熊/くま 本/もと 城/じょう|t|Kumamoto|stonewall||Ses murs se redressent vers le haut : même un ninja n'y grimpait pas, dit-on.
+兼/けん 六/ろく 園/えん|t|Ishikawa|garden||« Six qualités réunies » : espace, calme, art, âge, eau et vue.
+偕/かい 楽/らく 園/えん|t|Ibaraki|plum||« Jardin de la joie partagée » : en 1842, un seigneur l'ouvrit aussi au peuple.
+後/こう 楽/らく 園/えん|t|Okayama|crane||« Se réjouir après » : le bon chef ne se réjouit qu'après son peuple. Tiên ưu hậu lạc !
+太宰府/だざいふ 天満宮/てんまんぐう|t|Fukuoka|plum||Un prunier amoureux de son maître exilé l'aurait suivi en volant, depuis Kyoto.
+熊/くま 野/の 古/こ 道/どう|t|Wakayama|hike||Vieux chemins de pèlerins dans la forêt, vers trois grands sanctuaires.
+高/こう 野/や 山/さん|t|Wakayama|lotus||Le moine Kūkai y fonda son monastère en 816. On peut dormir et manger chez les moines.
+金刀比羅/ことひら 宮/ぐう|t|Kagawa|stonesteps|a|785 marches ! On dit Konpira-san : il protège les marins.
+有/あり 馬/ま 温/おん 泉/せん|t|Hyōgo|onsen|o|Une eau couleur de rouille, qu'on appelle « l'or ». Hideyoshi venait s'y reposer.
+鹿/か 島/しま 神/じん 宮/ぐう|t|Ibaraki|quake||Son dieu tient sous une pierre le poisson-chat géant qui fait trembler la terre.
